@@ -29,9 +29,6 @@
       "audit and risk",
       "finance",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -60,13 +57,11 @@
    "matches": [
     {
      "theme": "Education and skills",
-     "score": 4,
+     "score": 5,
      "matched": [
       "assessment",
+      "qualifications",
       "skills"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     }
    ]
@@ -103,9 +98,6 @@
       "finance",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -133,6 +125,17 @@
    "deadline_iso": "2027-01-18",
    "matches": [
     {
+     "theme": "Weather, climate and atmospheric science",
+     "score": 11,
+     "matched": [
+      "climate",
+      "climate change",
+      "decarbonisation",
+      "emissions",
+      "net zero"
+     ]
+    },
+    {
      "theme": "Research and innovation (sector-wide)",
      "score": 11,
      "matched": [
@@ -142,23 +145,6 @@
       "research and innovation",
       "science advisory",
       "science and technology"
-     ],
-     "contacts": [
-      "PVC Research and Innovation"
-     ]
-    },
-    {
-     "theme": "Weather, climate and atmospheric science",
-     "score": 9,
-     "matched": [
-      "climate",
-      "climate change",
-      "decarbonisation",
-      "net zero"
-     ],
-     "contacts": [
-      "Head of Meteorology",
-      "NCAS Reading"
      ]
     },
     {
@@ -169,10 +155,6 @@
       "data",
       "data science",
       "digital"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
      ]
     },
     {
@@ -182,9 +164,6 @@
       "economics",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     },
     {
@@ -194,10 +173,6 @@
       "built environment",
       "energy efficiency",
       "infrastructure"
-     ],
-     "contacts": [
-      "Henley Business School (Real Estate and Planning)",
-      "School of the Built Environment"
      ]
     },
     {
@@ -206,9 +181,6 @@
      "matched": [
       "higher education",
       "skills"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     }
    ]
@@ -241,9 +213,6 @@
      "matched": [
       "judicial",
       "regulation of"
-     ],
-     "contacts": [
-      "School of Law"
      ]
     }
    ]
@@ -279,11 +248,6 @@
       "cultural",
       "heritage",
       "libraries"
-     ],
-     "contacts": [
-      "Museum of English Rural Life",
-      "Special Collections",
-      "School of Arts and Communication Design"
      ]
     }
    ]
@@ -316,10 +280,6 @@
      "matched": [
       "housing",
       "planning"
-     ],
-     "contacts": [
-      "Henley Business School (Real Estate and Planning)",
-      "School of the Built Environment"
      ]
     }
    ]
@@ -353,10 +313,6 @@
       "infrastructure",
       "property",
       "real estate"
-     ],
-     "contacts": [
-      "Henley Business School (Real Estate and Planning)",
-      "School of the Built Environment"
      ]
     }
    ]
@@ -389,9 +345,6 @@
      "matched": [
       "judicial",
       "regulation of"
-     ],
-     "contacts": [
-      "School of Law"
      ]
     }
    ]
@@ -427,11 +380,6 @@
       "heritage",
       "museum",
       "museums"
-     ],
-     "contacts": [
-      "Museum of English Rural Life",
-      "Special Collections",
-      "School of Arts and Communication Design"
      ]
     }
    ]
@@ -465,10 +413,6 @@
       "cyber",
       "data",
       "digital"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
      ]
     },
     {
@@ -477,9 +421,6 @@
      "matched": [
       "corporate governance",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -511,9 +452,6 @@
      "matched": [
       "assessment",
       "skills"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     }
    ]
@@ -572,10 +510,6 @@
       "cyber security",
       "data",
       "digital"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
      ]
     },
     {
@@ -586,9 +520,6 @@
       "corporate governance",
       "finance",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     },
     {
@@ -597,10 +528,6 @@
      "matched": [
       "infrastructure",
       "property"
-     ],
-     "contacts": [
-      "Henley Business School (Real Estate and Planning)",
-      "School of the Built Environment"
      ]
     }
    ]
@@ -657,9 +584,6 @@
       "judicial",
       "legal",
       "tribunal"
-     ],
-     "contacts": [
-      "School of Law"
      ]
     },
     {
@@ -668,9 +592,6 @@
      "matched": [
       "audit and risk",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -704,9 +625,6 @@
       "audit and risk",
       "corporate governance",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     },
     {
@@ -716,9 +634,6 @@
       "judicial",
       "legal",
       "regulation of"
-     ],
-     "contacts": [
-      "School of Law"
      ]
     }
    ]
@@ -774,10 +689,6 @@
       "AI",
       "artificial intelligence",
       "digital"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
      ]
     },
     {
@@ -788,9 +699,6 @@
       "finance",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -824,10 +732,6 @@
       "AI",
       "artificial intelligence",
       "digital"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
      ]
     },
     {
@@ -838,9 +742,6 @@
       "finance",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -873,9 +774,6 @@
      "matched": [
       "audit and risk",
       "pensions"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -921,7 +819,7 @@
    "about": "About the appointment Back to top of page Introduction The Prime Minister wishes to appoint five new Trustees to the National Gallery Board. The National Gallery is a charity and Arm’s Length Body sponsored by the Department for Digital, Culture, Media and Sport. We are looking for exceptional individuals to join the Board of Trustees, to fill the following specialist roles, alongside one generalist Trustee position: Chair of the Audit & Finance Committee Chair of the Scientific Consultative Group Chair of the Digital Advisory Board Property Trustee Appointment description The role of a Trustee is to play a collective part in the governance of the National Gallery in ensuring it meets its duties as set out in the Museums and Galleries Act 1992 and in accordance with charity law. As a Trustee, you will share responsibility for ensuring the National Gallery continues to be a sustainable, well-run organisation, focused on delivering its mission. You will combine the legal duties of a Trustee, to ensure compliance, prudence and care, with the ethical values of the organisation, to serve the public, to be inclusive, empathetic and forward-looking, and to promote the public’s enjoyment and understanding of painting and other fine art. Generally, all Trustees will, through either the main Board or the delegated activities of its sub-committees: Contribute actively to the strategic direction of the National Gallery Ensure that high standards of corporate governance are maintained and that the National Gallery has effective control systems, decision making processes and management in place Oversee the financial stability of the National Gallery Oversee the risks and opportunities for the National Gallery’s main activity Protect the assets of the National Gallery Hold the Executive to account for delivery and performance while providing support and constructive challenge Demonstrate an energetic commitment to the National Gallery’s mission, brand and values Act as positive champions and advocates for the National Gallery and its work Trustees must adhere to the Seven Principles of Public Life and the Twelve Principles of Governance . For those currently employed in the industry, candidates will need to be clear about any potential conflicts between this role and their other professional activities and be able to propose ways to manage conflicts should they arise. Organisation description The National Gallery is a public museum with a uniquely important collection of pictures which it holds for the benefit of all. It constitutes a living legacy of humanity’s highest cultural achievements in painting and is an inestimable resource for understanding the world as we have inherited it. Established in 1824, the Gallery’s statutory responsibilities include caring for and adding to the collection; displaying the collection to the public and making it available for the purpose of research and study; and generally promoting the public’s enjoyment and understanding of painting and fine art. The Gallery recently celebrated its Bicentenary, culminating in July 2025, and is now looking ahead to its third century. Earlier this year, the Gallery launched a new 10-year strategy, setting major priorities and ambitions over the next decade, including the redevelopment of Saint Vincent House, the transformation of the entire estate and the public realm, and expanding the collection to include modern paintings. Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
    "person_spec": "Person specification Back to top of page Essential criteria Knowledge: a clear understanding of the work, priorities and challenges of the National Gallery Judgement: effective decision-making skills and the ability to contribute to Board discussion, strategy and policy development Communication: strong communication and interpersonal skills, and the ability to represent and advocate for the National Gallery Collaboration: the ability to work closely with other Trustees and senior management of the National Gallery providing both support and constructive challenge. A demonstrable commitment to improving access and opportunities for people from a diverse range of backgrounds throughout the UK As well as seeking generalist candidates who can demonstrate the essential criteria outlined above, we are also seeking candidates who are able to demonstrate significant expertise in one or more of the following areas, reflecting the Gallery's current strategic priorities and governance needs : Finance Trustee: Leadership experience of working in finance and/or risk management; An ability to Chair and ensure effective governance for the Gallery’s Audit & Finance Committee; The ability to provide robust financial oversight of re-development of Saint Vincent House and the Gallery’s wider investment programme and ensure appropriate risk management frameworks are in place; Desirable: A recognised qualification in finance and audit. Science Trustee: Proven expertise gained through a professional and/or academic background in science; An ability to Chair and ensure effective governance of the Gallery’s Scientific Consultative Group; Desirable: A knowledge of imaging and material science. Digital Trustee: Leadership experience in digital, technology or innovation; Strong understanding of emerging technologies and the digital landscape, with the ability to provide strategic oversight of the Gallery’s digital transformation and audience engagement; The ability to Chair and ensure effective governance of the Gallery’s Digital Advisory Board. Property Trustee: Leadership experience in the construction and property development sector, including but not limited to knowledge of major construction, refurbishment projects or associated contracts. The ability to help guide the Board through current capital projects and a major development on the Gallery's estate.",
    "first_seen": "2026-12-16",
-   "open": true,
+   "open": false,
    "deadline_iso": "2026-12-16",
    "matches": [
     {
@@ -933,9 +831,6 @@
       "finance",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     },
     {
@@ -944,10 +839,6 @@
      "matched": [
       "construction",
       "property"
-     ],
-     "contacts": [
-      "Henley Business School (Real Estate and Planning)",
-      "School of the Built Environment"
      ]
     }
    ]
@@ -975,6 +866,18 @@
    "deadline_iso": "2027-01-15",
    "matches": [
     {
+     "theme": "Education and skills",
+     "score": 17,
+     "matched": [
+      "Department for Education",
+      "curriculum",
+      "schools",
+      "skills",
+      "teachers",
+      "teaching"
+     ]
+    },
+    {
      "theme": "Mathematics, statistics, computing and AI",
      "score": 15,
      "matched": [
@@ -984,24 +887,6 @@
       "data",
       "digital",
       "modelling"
-     ],
-     "contacts": [
-      "Department of Mathematics and Statistics",
-      "Department of Computer Science"
-     ]
-    },
-    {
-     "theme": "Education and skills",
-     "score": 12,
-     "matched": [
-      "curriculum",
-      "schools",
-      "skills",
-      "teachers",
-      "teaching"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     },
     {
@@ -1011,9 +896,6 @@
       "accounting",
       "audit and risk",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -1042,17 +924,15 @@
    "matches": [
     {
      "theme": "Education and skills",
-     "score": 17,
+     "score": 22,
      "matched": [
+      "Department for Education",
       "School Teachers' Review Body",
       "schools",
       "skills",
       "teacher",
       "teachers",
       "teaching"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     }
    ]
@@ -1081,16 +961,14 @@
    "matches": [
     {
      "theme": "Education and skills",
-     "score": 13,
+     "score": 18,
      "matched": [
+      "Department for Education",
       "schools",
       "skills",
       "teacher",
       "teachers",
       "teaching"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     }
    ]
@@ -1118,17 +996,15 @@
    "matches": [
     {
      "theme": "Education and skills",
-     "score": 18,
+     "score": 23,
      "matched": [
+      "Department for Education",
       "School Teachers' Review Body",
       "schools",
       "skills",
       "teacher",
       "teachers",
       "teaching"
-     ],
-     "contacts": [
-      "Institute of Education"
      ]
     },
     {
@@ -1137,9 +1013,6 @@
      "matched": [
       "economics",
       "economist"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     }
    ]
@@ -1163,7 +1036,7 @@
    "about": "About the appointment Back to top of page Introduction The Prime Minister wishes to appoint a new Chair to lead The National Heritage Memorial Fund (The Memorial Fund) and The National Lottery Heritage Fund (The Heritage Fund) Board. The appointment is made with the advice of the Secretary of State for Digital, Culture, Media & Sport. We are committed to building a Board that reflects the UK’s breadth of perspective. We welcome applications from individuals of all backgrounds, including those from underrepresented groups such as people from ethnic minority backgrounds, a wide range of ages, and diverse lived experiences from across the UK. Appointment description Leadership and Governance: The Chair leads the Board with clear purpose, driving the strategic direction of The Memorial Fund and The Heritage Fund in line with the aims of the National Lottery and ministerial direction. They will champion the highest standards of governance, forge a high-performing, collaborative team and hold the Executive fully accountable for delivery. Strategic Oversight and Priorities: The Chair will need to have a broad understanding of the UK’s heritage and a commitment to promoting its public understanding and enjoyment, together with strong skills in strategic leadership, analytical thinking, influencing, communication and a sound understanding of corporate governance. Governance, Accountability and Risk: The Chair is responsible for ensuring the Board maintains high standards of corporate governance and complies with all statutory or administrative requirements related to the use of public funds. Advocacy: The Chair is the primary Board-level ambassador for The Memorial Fund and The Heritage Fund . The Chair champions the organisation’s aims and strategic objectives. Time Commitment: The Chair attends six Board meetings per year, some spanning two days to include site visits, alongside ad-hoc project openings, site visits, and stakeholder events. Attendance at specific Committees and Panel meetings (such as Audit & Risk, Investment, or Remuneration) is at the Chair’s discretion. Location: Meetings take place across the UK with at least one based in London. Organisation description The National Heritage Memorial Fund and The National Lottery Heritage Fund operate as an arm's-length body, with an independent Board of Trustees. The National Heritage Memorial Fund was established in 1980 to save some of the UK’s finest heritage at risk of loss. In 1994, The National Heritage Memorial Fund became the distributor of the heritage share of National Lottery money for good causes, which it now operates through The National Lottery Heritage Fund. Our 10-year strategy, Heritage 2033, sets out The Heritage Fund’s ambitions to support projects of all sizes that connect people and communities to the UK’s heritage. Following the announcement of the government’s review of National Lottery good cause funding, National Lottery Good Causes: Fund What Matters to You , the Heritage Fund will continue to work in partnership with DCMS to ensure National Lottery funding remains responsive to the needs of communities across the UK and delivers maximum public benefit. Board composition The Board currently consists of 10 Trustees, including representatives for Northern Ireland, Wales and Scotland. Further information about the Fund (including a list of current Trustees) can be found on its website at https://www.heritagefund.org.uk/about/our-people/board-trustees Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
    "person_spec": "Person specification Back to top of page Essential criteria Candidates must be able to demonstrate the following essential criteria: Knowledge: A broad understanding of the UK’s heritage sector, and the strategic objectives, and values of The National Heritage Memorial Fund and The National Lottery Heritage Fund and a commitment to promoting its wider public understanding and enjoyment to the widest audience. Leadership: The ability to set strategic vision in line with the aims of the Government and the National Lo ttery, and to drive f orward priorities for the organisation and also provide support and constructive challenge to the executive particularly during periods of change. Governance: Board experience with a track record of ensuring high quality corporate governance and an understanding of public sector accountability and the requirements of public sector spending. Relationship Building: The ability to build and maintain effective relationships with the executive board, and with Ministers, senior stakeholders and partners across the UK. Communication: Strong communication skills, including as a public speaker with the ability to be a media representative and senior ambassador for an organisational cause. Diversity: A commitment to, and knowledge of, diversity, equality and inclusion and the Government’s Place strategy.",
    "first_seen": "2026-12-16",
-   "open": true,
+   "open": false,
    "deadline_iso": "2026-12-16",
    "matches": [
     {
@@ -1174,9 +1047,6 @@
       "corporate governance",
       "investment",
       "leadership"
-     ],
-     "contacts": [
-      "Henley Business School"
      ]
     },
     {
@@ -1185,11 +1055,6 @@
      "matched": [
       "National Heritage Memorial Fund",
       "heritage"
-     ],
-     "contacts": [
-      "Museum of English Rural Life",
-      "Special Collections",
-      "School of Arts and Communication Design"
      ]
     }
    ]
@@ -1220,14 +1085,289 @@
      "matched": [
       "environment",
       "environmental"
-     ],
-     "contacts": [
-      "School of Biological Sciences",
-      "Centre for Agri-Environmental Research"
+     ]
+    }
+   ]
+  },
+  "9763": {
+   "id": "9763",
+   "title": "Bank of England - External Members Monetary Policy Committee",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9763",
+   "organisation": "Bank of England - Monetary Policy Committee",
+   "sponsor_department": "HM Treasury",
+   "location": "London",
+   "sectors": "Finance and Audit",
+   "skills": "Business, Regulation",
+   "number_of_vacancies": "2",
+   "time_commitment": "Adhoc",
+   "remuneration": "£179,200 per annum",
+   "length_of_term": "3 years",
+   "application_deadline": "Midday on 20 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "Midday on 20 January 2027",
+   "about": "About the appointment Back to top of page Introduction Thank you for your interest in joining the Bank of England as an external member of the Monetary Policy Committee (MPC). The Bank is one of the UK’s most important economic institutions. Its mission is to promote the good of the people of the UK by maintaining monetary and financial stability. The role as an external member of the MPC is a high profile and influential position designed to ensure the Committee benefits from expertise and thinking outside of the Bank of England. The successful candidates will be one of four external members on the MPC. They will represent the MPC externally, including through appearances in front of the Treasury Select Committee. Diversity and inclusion is a top priority for the Bank. The recruitment panel particularly encourages applicants who would help the Bank better reflect the society it serves, encourage diverse ideas, and be open to perspectives that challenge prevailing wisdom. Thank you, once again, for your interest in this role and for taking the time to read through this pack, which provides further information. We look forward to hearing from you, Brian Bell (Panel Chair) Chief Economic Adviser, HM Treasury Introduction from the Chair From the Governor of the Bank of England, Andrew Bailey Thank you for your interest in the role of External Member of the Monetary Policy Committee at the Bank of England. The MPC’s decisions matter to households and businesses across the country. External members play a particularly important part in those decisions, bringing perspectives, experience and independent thinking from outside the Bank to our assessment of the economy and the choices we make on monetary policy. This is a demanding role, combining rigorous economic analysis and independent judgement with a responsibility to explain the Committee’s decisions clearly and openly. We are looking for candidates with the expertise to reach their own conclusions, the confidence to test and challenge the views of others, and the ability to work constructively with colleagues around the MPC table. The Bank and HM Treasury welcome applications from the widest possible range of backgrounds. Thank you for taking the time to consider this important role. We look forward to hearing from you. Appointment description The Bank of England Act 1998 established the MPC as a Committee of the Bank. The MPC consists of nine members - the Governor, the Deputy Governors for Monetary Policy, Financial Stability, and Markets & Banking, a member appointed by the Governor (the Bank’s Chief Economist) and four external members appointed by the Chancellor. The appointment of external members to the MPC is designed to ensure that the Committee benefits from thinking and expertise in addition to that gained inside the Bank. Each member of the MPC brings economic expertise and experience. Members do not represent particular groups or areas. They are independent. A non-voting representative of the Treasury may attend MPC meetings. Monetary Policy Objectives The MPC has responsibility for formulating monetary policy. As set out in the Bank of England Act 1998, the monetary policy objectives of the Bank of England are: (a) to maintain price stability; and (b) subject to that, to support the economic policy of His Majesty’s Government, including its objectives for growth and employment. Price stability is defined by the Government’s inflation target, currently 2 per cent measured by the 12-month change in the Consumer Prices Index. Committee Meetings Monetary policy decisions are made by a vote of the Committee on a one-person one-vote basis. There are eight decision rounds per year at six to seven weekly intervals. In the run up to each decision the MPC attends a number of meetings in which members receive extensive briefing and analysis on the economy from Bank of England staff.. The Committee is also told about business conditions around the UK by the Bank's Agents. The Agents' role is to talk directly to business to gain intelligence and insight into current and future economic developments and prospects. The meetings are in person. Some of the later meetings are transcribed and written transcripts, along with related staff policy briefing material, will be published with an 8-year lag. Public Communications The MPC goes to great lengths to explain its thinking and decisions. The MPC publishes both the minutes of its policy meetings and (in the relevant months) the Monetary Policy Report at the same time as its policy decision. The minutes give a full account of the policy discussion, including differences of view. They also record the votes of the individual members of the Committee alongside a short explanation. The Committee has to explain its actions regularly to parliamentary committees, particularly the Treasury Committee. MPC members also speak to audiences throughout the country, explaining the MPC's policy decisions and thinking. This is a two-way dialogue. Members of the MPC are expected to engage in the wider monetary policy debate and members frequently give public speeches to a variety of audiences. Regional visits also give members of the MPC a chance to gather first-hand intelligence about the economic situation from businesses and other organisations. In addition to the MPC minutes corresponding to each of the eight MPC meetings scheduled each year, the Bank publishes its Monetary Policy Report every quarter. This report gives an analysis of the UK economy and the factors influencing policy decisions. The Monetary Policy Report also includes more detailed analysis of topical issues and forecasts and scenarios for the UK economy. Organisation description As the country's central bank, the Bank of England sits at the heart of the UK’s economy and financial system. Its mission is to promote the good of the people of the United Kingdom by maintaining monetary and financial stability. The Bank was founded in 1694 and its roles and functions have evolved and changed over its three-hundred-and-thirty year history. Since its foundation, it has been the Government's banker and, since the late 18th century, it has been banker to the banking system more generally – “the bankers' bank”. The Bank is perhaps most visible to the general public through its banknotes, having had a monopoly of the issue in England and Wales since the middle of the nineteenth century. Through its market operations it is the ultimate source of reserves to the banking system, and its “Bank Rate” is the benchmark for all short-term sterling interest rates. It also manages the UK's foreign exchange and gold reserves and operates the high value payment system (RTGS). The Bank is owned by the UK Government and is accountable to both Parliament and the general public. In 1997 the Bank was given operational independence to set interest rates so as to achieve a monetary stability target set by the Government – currently an inflation target based on the Consumer Prices Index. Policy decisions – relating both to Bank Rate and to the asset purchases/sales for monetary policy purposes – are taken by the Bank’s Monetary Policy Committee (MPC) and implemented through the Bank’s financial market operations. The Bank’s role in promoting financial stability was expanded following the crisis of 2007-09. In 2009 the Bank became responsible for the resolution of failing banks, and for the oversight of payment systems. The Bank was then given a statutory objective to “protect and enhance the stability of the financial system”. In 2013 its Financial Policy Committee (FPC) was given powers to act against threats to the resilience of the financial system and, through its Prudential Regulation Authority (PRA), the Bank became responsible for ensuring the safety and soundness of individual banks and insurers. The Bank also became responsible for the supervision of financial market intermediaries such as payment and clearing systems, whic",
+   "person_spec": "Person specification Back to top of page Essential criteria Strong and proven economics knowledge and skills – candidates must have the expertise and experience necessary to make independent monetary policy decisions. Candidates must demonstrate that they have used their economic expertise leading at a very senior level in commercial or retail banking, business, financial markets, a policymaking environment or academia. Analytical ability – candidates will need to be able to absorb large volumes of complex information and reach reasoned and robust conclusions quickly. Independence of thought - candidates must be independently minded and be able to exert their influence within the Bank, the MPC and in the wider external policy debate. Candidates must be able to form their own views and decisions. Interpersonal skills – candidates must be able to work respectfully and constructively with other members of the Committee and Bank of England staff. Communication skills – candidates must be able to communicate with complete credibility in the markets and the media and be able to defend decisions under pressure. Candidates must be able to contribute towards the promotion of public understanding of MPC deliberations and possess the ability to judge the appropriate tone and frequency of their public interventions. Undisputed integrity and standing – candidates must have the ability to maintain discretion and engender trust in staff, peers and stakeholders. MPC members are required to treat as absolutely confidential the proceedings of meetings. A willingness to abide by necessary conflict of interest constraints is also required. Desirable criteria We welcome applications from candidates with a wide range of professional backgrounds and experience. We would particularly welcome applications from those with experience of engaging with, or working in, UK businesses outside the financial services sector, but such experience is not essential.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-20",
+   "matches": [
+    {
+     "theme": "Business, finance and governance",
+     "score": 19,
+     "matched": [
+      "Bank of England",
+      "Treasury Committee",
+      "banking",
+      "economics",
+      "economist",
+      "finance",
+      "financial services"
+     ]
+    },
+    {
+     "theme": "Education and skills",
+     "score": 4,
+     "matched": [
+      "assessment",
+      "skills"
+     ]
+    }
+   ]
+  },
+  "9760": {
+   "id": "9760",
+   "title": "National Savings & Investments - Non Executive Directors",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9760",
+   "organisation": "National Savings and Investments",
+   "sponsor_department": "HM Treasury",
+   "location": "London",
+   "sectors": "Business and Trade",
+   "skills": "Change Management",
+   "number_of_vacancies": "2",
+   "time_commitment": "45 day(s) per annum",
+   "remuneration": "£800 per day",
+   "length_of_term": "3 years",
+   "application_deadline": "12:15pm on 26 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "12:15pm on 26 January 2027",
+   "about": "About the appointment Back to top of page Introduction This is an exciting time to join NS&I. This will be an opportunity to join an organisation trusted by millions of savers and offers the rare chance to deliver tangible national impact while driving innovation, digital transformation and outstanding customer outcomes. NS&I is delivering a transformation programme which will see a transition to a new multi-supplier operating model, ensuring that it will have strong, resilient infrastructure and a flexible and scalable operation that can continue to serve savers and the Government for generations to come. The transformation programme is in recovery, so it will be a key point of focus for the Board and the organisation for the next 2 – 3 years. There has also been significant tracing failures of the accounts of deceased customers. Both issues are operationally complex, have undermined stakeholder confidence in the institution, and led to increased political scrutiny of NS&I’s capabilities and governance. The successful candidates will join the organisation through these challenges and re-establish NS&I’s reputation and standing as a trusted, efficient and effective institution. Introduction from the Minister Thank you for your interest in joining National Savings and Investments’ (NS&I) Board. NS&I is one of the largest savings organisations in the UK with more than 24 million customers and over £251 billion invested. NS&I is both a non-ministerial government department and an Executive Agency of the Chancellor of the Exchequer and plays a key role in the government’s debt financing strategy. NS&I’s core objective is to raise cost-effective finance for the government. NS&I is going through a significant period of transition following recent reviews of its transformation programme. The pace of change in the UK financial services sector is rapid, and NS&I needs to be operationally resilient and able to respond in a nimble, proactive way to changes in policy or in the broader savings market. The new Non-Executive Directors will support NS&I on the next phase of this journey to deliver the right outcomes for customers and taxpayers. At the same time, NS&I must also ensure it does right by its customers following confirmation of an error within its bereavement claims processes. Customers must be reunited with their funds and compensated appropriately. The new Non-Executive Directors will need to support NS&I throughout this process to ensure NS&I delivers the right outcomes for its customers. It is crucial that the panel finds the right candidates to support NS&I during this crucial part of their journey. To achieve this, the recruitment panel encourages applicants from underrepresented groups so NS&I can better reflect the society it serves, encourage diverse ideas, and be open to perspectives that challenge prevailing wisdom. If you have the skills and experience that we are looking for and are motivated to join the NS&I Board, supporting the executive leadership team to develop and grow this crucial organisation, then we look forward to hearing from you and wish you every success with your application. Thank you, once again, for your interest in this role and for taking the time to read through this pack, which provides further information. We look forward to hearing from you. Torsten Bell MP Minister for Pensions Appointment description The main tasks of the independent Non-Executive Board members and NS&I Chair include: Strategy Helping ensure a sound strategy for NS&I is in place serving the interests of government and meeting agreed performance targets. Independent Non-Executive Board members support the development of the strategy by challenging the Executive Team in terms of robustness and contributing ideas, bringing their own expertise and experience to bear as external sources of advice on key strategic issues. Management and oversight Playing a key role in the monitoring, continuous evaluation of and, where necessary, challenging the performance and supporting the development of NS&I’s senior Executives. Ensuring the senior teams champion the values and behaviours expected at NS&I as well as shaping the culture for future direction. They will also contribute to the development of NS&I’s outsourcing partnerships. Risk and compliance Providing effective leadership of NS&I within a framework of prudent and effective controls which enables risk to be assessed and managed. Governance Contributing as a member of the Board and its sub-committees. Independent Non-Executive Board members also develop the effectiveness of NS&I’s governance structure, as appropriate, giving independent assurance to HM Treasury Ministers that NS&I abides by the highest standard of business conduct. The Board adopts the Annual Report and Accounts and gives support to its signature by the Accounting Officer. In addition to the responsibilities above, further details of the Chair’s and NS&I Board’s formal responsibilities are provided in the Framework Document between NS&I and HM Treasury and the Board’s terms of reference . The current Chair of the Remuneration Committee is expected to leave in October 2027. Further information on the NS&I Remuneration Committee's terms of reference can be found here . Organisation description National Savings and Investments (NS&I) is one of the largest savings organisations in the UK with more than 24 million customers and over £251 billion invested. NS&I is both a non-ministerial government department and an Executive Agency of the Chancellor of the Exchequer. Our origins can be traced back more than 160 years to 1861. When customers invest in NS&I products, they are lending to the Government. In return, the Government pays interest or prizes for Premium Bonds. We offer 100% security on all deposits, as we are backed by HM Treasury. Our vision NS&I’s vision is to inspire a stronger savings culture by being the most trusted UK savings provider, giving everyone the opportunity to save confidently. Our purpose Creating value through delivering cost-effective debt financing Providing services to government Helping government to deliver policy objectives More information about NS&I can be found on its website at www.nsandi.com . Board composition NS&I’s advisory Board assists in developing NS&I’s strategy and advises on the operational implications and effectiveness of policy proposals, as well as scrutinising performance and challenging Executive Directors on how well NS&I is achieving its objectives. The Chief Executive is required to follow the advice of the Board, except where it conflicts with his or her obligations as Accounting Officer. In particular, NS&I’s Board advises on five main areas: strategic clarity: setting the NS&I vision commercial sense: scrutinising the allocation of financial and human resources talented people: ensuring NS&I has secured sufficient capability and capacity to meet current and future needs results focused: agreeing the corporate plan and monitoring its delivery management information: ensuring that clear, consistent and comparable performance information is used to drive improvements. The NS&I Board is comprised of: up to seven independent Non-Executive directors, one of whom acts as Chair of the Board the Chief Executive and other Executive Directors a representative (senior civil servant) from HM Treasury's Fiscal Group. Non Executive Members Luke Jensen – Chair to the Board David Woodward – Independent Non-Executive Director Nina Hingorani-Crain – Independent Non-Executive Director Melanie Moreland - Independent Non-Executive Director Executive Members of the Board Sir Jim Harra KCB – Chief Executive Officer of NS&I Charlotte Goodrich – Chief Financial Officer HM Treasury Representatives on the NS&I Board Marion Ando and Chloe McCarthy-Evenson, Co-Deputy Directors, Debt and Reserves Management, HM Treasury For further information about the Board may be found at https://www.nsandi.com/about-us/govern",
+   "person_spec": "Person specification Back to top of page Essential criteria We are recruiting for two Non-Executive Directors through this campaign. Please indicate which role you would like to apply for in your application. Essential criteria common to both roles Experience : extensive experience in executive and / or non-executive positions in financial services, e.g., retail banking or building societies, accountancy, investment banking, investment management, personal asset management etc. to bring specific insight to Board discussions, together with commercial experience relevant to our broader business. Skills : Independence and impartiality, including an ability to question or challenge the NS&I Executive team, using and applying their experience from elsewhere, and to challenge constructively the existing way of doing things. Judgement: Business strategy skills, including an ability to interpret business and management information to determine business performance and development, an ability to simplify and focus on big issues, an ability to understand and appreciate the impact of the transformational change that has already taken place within NS&I and to support the continuing need for change. Working with others: Influencing and communicating skills, including an ability to develop an effective and constructive relationship with the Chair, Chief Executive, other executive and non-executive Board members and other key external influencers. Knowledge : The ability to quickly gain an understanding of government and public sector governance requirements and the way of working. Direct experience of the public sector is not required. For the Retail Finance sector role: Experience: In the consumer finance sector with evidence of taking a retail customer-centric approach to development and delivery of retail products and services, ideally gained in consumer centric financial services or similar. For the Remuneration Committee role: Experience: Senior-level human resources experience in an executive or non-executive role within a government-related organisation, including an understanding of the constraints HR operates within in government, together with experience as a member of the Remuneration Committee. Desirable criteria Desirable criteria common to both roles Experience: In technology and large transformation programmes, to bring specific insight to Board discussions, together with commercial experience relevant to our broader business. Knowledge: Regulatory and compliance knowledge, including UK financial regulations, FCA/PRA requirements and public sector compliance frameworks For the Remuneration Committee role: Experience: The ability to develop talent, incentivise, and reward good performance. Delivering business strategy into implementation. Workforce management skills, including talent development, performance management and pay/reward strategy, as well as an ability to understand the implementation of change from a people perspective.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-26",
+   "matches": [
+    {
+     "theme": "Business, finance and governance",
+     "score": 15,
+     "matched": [
+      "accounting",
+      "banking",
+      "finance",
+      "financial services",
+      "investment",
+      "leadership",
+      "pensions"
+     ]
+    }
+   ]
+  },
+  "9759": {
+   "id": "9759",
+   "title": "Trustee, National Heritage Memorial Fund",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9759",
+   "organisation": "National Heritage Memorial Fund/Heritage Lottery Fund (The National Lottery Heritage Fund)",
+   "sponsor_department": "Department for Digital, Culture, Media and Sport",
+   "location": "Various",
+   "sectors": "Culture, Media & Sport",
+   "skills": "Business, Communication",
+   "number_of_vacancies": "1",
+   "time_commitment": "5 day(s) per month",
+   "remuneration": "£10,500 per annum",
+   "length_of_term": "3 years",
+   "application_deadline": "Midday on 13 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "Midday on 13 January 2027",
+   "about": "About the appointment Back to top of page Introduction The Prime Minister wishes to appoint a new Trustee to the National Heritage Memorial Fund and The National Lottery Heritage Fund. In addition to their responsibilities as a Trustee, the successful candidate will serve as Chair of the Remuneration and People Committee and Chair of the Grant-in-Aid (non-Lottery) Panel. DCMS is committed to building Public Body Boards that reflect the UK’s breadth of perspective. We welcome applications from individuals of all backgrounds from across the country, including those from underrepresented groups such as people from ethnic minority backgrounds, a wide range of ages, and diverse lived experiences. We recognise that relevant experience can be gained through a variety of professional, community or lived experience routes. We welcome applicants who can demonstrate the required skills and the ability to contribute effectively at Board level, including those who have developed equivalent experience outside of traditional senior leadership roles. Appointment description Trustees are responsible for setting the strategic direction of the Heritage Fund and the Memorial Fund, making sure public funding is used well and supporting the organisation to deliver its aims for heritage across the UK. Key responsibilities for Trustees of the National Heritage Memorial Fund and The National Lottery Heritage Fund: Help set the long-term strategy and priorities for the Heritage Fund and Memorial Fund. Understand the organisation’s work, the environment it operates in and the needs of the communities it serves. Make fair, evidence-based decisions about how funding is allocated and distributed. Oversee the work of committees and panels, making sure decisions are consistent with the Board’s strategy and responsibilities. Review business plans, budgets, annual reports and accounts, and ask constructive questions where needed. Make sure the organisation has effective governance, risk management and internal controls. Support positive organisational change and development. Hold the executive team to account for performance, delivery and use of public money. Build constructive relationships with stakeholders and support strong partnerships across the heritage sector and beyond. Ensure equality, diversity, inclusion are embedded at all levels of the organisation and across its work. Act in line with the organisation’s values and the standards expected of Board Members of Public Bodies. Additional responsibilities for the Trustee: Chair Remuneration and People Committee meetings, which take place twice a year. The Committee provides support and advice to the Board and the Executive with respect to matters relating to remuneration and any people-related issues. Chair the Grant-in-Aid/non-lottery Panel, which meets approximately twice a year, when there is active business. The Panel was established to take decisions on non-lottery applications from Devolved Governments and UK Government departments and the National Heritage Memorial Fund under a Memorandum of Understanding. Term Length: 3 years Time Commitment: The overall expected time commitment is approximately 5 days a month. The Board usually meets 6-8 times a year, with each meeting lasting approximately six hours. Some meetings include project visits the day prior. Trustees are also expected to attend project openings, to represent the Heritage Fund and Memorial Fund in the media, and to speak on behalf of the organisation at public events in relation to the area or nation they represent. Trustees should allow time to read and consider papers before meetings and to provide comments or advice between meetings where needed. As Chair of the Remuneration and People Committee, the trustee will be expected to attend 2 Remuneration and People Committee meetings per year, with meetings lasting around one hour. The Trustee will also Chair the Grant-in-Aid/non-lottery Panel, which meets approximately twice a year, when there is active business. These meetings take place virtually and usually last one hour. Location: Board meetings rotate between the three English areas and the other three home nations, with additional meetings in London where necessary. Hybrid or remote attendance options may be available, including as a reasonable adjustment. Occasional national travel may be required, with accessibility support provided where needed. Remuneration & Expenses: The Trustee is remunerated at £10,500 per year. Trustees travel and subsistence costs that are necessarily and properly incurred during official business will be reimbursed in line with the Heritage Fund policy. Organisation description The National Heritage Memorial Fund was established in 1980 to save some of the UK’s finest heritage at risk of loss. Taken together, the treasures it saves form a permanent memorial to those who have given their lives for the UK. As a fund of last resort, the Memorial Fund provides financial assistance towards the acquisition, preservation and maintenance of some of the UK’s finest objects and landscapes. The Memorial Fund has an endowment that currently stands at approximately £71.4m and is in annual receipt of a £5m grant in aid from the government. In 1994, the Memorial Fund became the distributor of the heritage share of National Lottery money for good causes, which it now operates through The National Lottery Heritage Fund . Since its inception, the Heritage Fund has awarded over £9.2 billion to 48,900 projects across the UK from money raised by the National Lottery for good causes. The Heritage Fund currently receives 20% of good causes income; for the 2026/27 financial year this was approximately £370m. Our 10-year strategy, Heritage 2033, sets out the Heritage Fund’s ambitions to support projects of all sizes that connect people and communities to the UK’s heritage. Over the decade from 2023 the Heritage Fund is taking a longer-term view, investing in heritage for the future as well as for the present; investing in places, not just individual projects, to bring about benefits for people, places and the natural environment. Our vision is for heritage to be valued, cared for and sustained for everyone, now and in the future. Over the 10-year strategy, the Heritage Fund aims to invest £3.6 billion raised for good causes by National Lottery players to make a decisive difference for people, places and communities, strengthening and focusing support for the UK’s heritage using four investment principles: saving heritage; protecting the environment; inclusion, access and participation; and organisational sustainability. Board composition The National Heritage Memorial Fund was established by the National Heritage Act 1980 (NHA1980) and is vested in and administered by a body corporate known as the Trustees of the National Heritage Memorial Fund (the ‘Board of Trustees’). The functions of the Board of Trustees are set out principally in the NHA1980 (as amended) and the National Lottery etc. Act 1993 (NLA1993). Trustees are appointed by the Prime Minister. Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
+   "person_spec": "Person specification Back to top of page Essential criteria In your application, you should provide evidence of how you meet each of the essential criteria. We welcome evidence gained through volunteering, community activity, academic study, professional practice or lived experience. Knowledge: A strong interest in, and the capability to quickly build a working knowledge of, the remit, strategic priorities, and key challenges facing the Memorial Fund, the Heritage Fund, and the wider UK heritage sector, including the protection of built heritage, such as industrial heritage. Judgement: Demonstrates sound judgment across strategy, governance, and financial accountability by critically analysing complex information to deliver clear, evidence-based recommendations that align with the Fund's objectives. Equality: A demonstrable commitment to diversity, equality and inclusion; and factoring nationwide perspectives into all decision making. Stakeholder Engagement: Ability to build collaborative, trusting, and impactful professional relationships across a diverse range of senior stakeholders, with the confidence to influence and advise stakeholders. Communication: Strong communication and interpersonal skills with the ability to listen, accept challenges and constructively challenge others with clarity and respect. Additional Criteria Chairing: Strong leadership and chairing skills, with the ability to foster constructive challenge, build consensus, and ensure meetings operate effectively. Desirable criteria The following expertise or experience could be helpful but is not essential: Place, communities and local delivery: Experience of working with local communities, for example through local government, on placemaking, community development, youth engagement or heritage projects. Heritage & public benefit funding: An understanding of how grants, funding, or community investment can create long-term impact for people, places and heritage. Heritage at risk or collections expertise: Knowledge or experience of heritage at risk such as collections, archives, museums, historic buildings, landscapes, conservation or cultural property.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-13",
+   "matches": [
+    {
+     "theme": "Heritage, museums, archives and the arts",
+     "score": 13,
+     "matched": [
+      "National Heritage Memorial Fund",
+      "archives",
+      "collections",
+      "cultural",
+      "heritage",
+      "museums"
+     ]
+    },
+    {
+     "theme": "Environment, ecology and land",
+     "score": 4,
+     "matched": [
+      "conservation",
+      "environment"
+     ]
+    }
+   ]
+  },
+  "9757": {
+   "id": "9757",
+   "title": "Trustee and Chair of the Memorial Fund Panel, National Heritage Memorial Fund",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9757",
+   "organisation": "National Heritage Memorial Fund/Heritage Lottery Fund (The National Lottery Heritage Fund)",
+   "sponsor_department": "Department for Digital, Culture, Media and Sport",
+   "location": "Various",
+   "sectors": "Culture, Media & Sport",
+   "skills": "Business, Communication",
+   "number_of_vacancies": "1",
+   "time_commitment": "5 day(s) per month",
+   "remuneration": "£10,500 per annum",
+   "length_of_term": "3 years",
+   "application_deadline": "Midday on 13 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "Midday on 13 January 2027",
+   "about": "About the appointment Back to top of page Introduction The Prime Minister wishes to appoint a new Trustee to the National Heritage Memorial Fund and The National Lottery Heritage Fund. In addition to their responsibilities as a Trustee, the successful candidate will serve as a Chair of the Memorial Fund Panel. DCMS is committed to building Public Body Boards that reflect the UK’s breadth of perspective. We welcome applications from individuals of all backgrounds from across the country, including those from underrepresented groups such as people from ethnic minority backgrounds, a wide range of ages, and diverse lived experiences. We recognise that relevant experience can be gained through a variety of professional, community or lived experience routes. We welcome applicants who can demonstrate the required skills and the ability to contribute effectively at Board level, including those who have developed equivalent experience outside of traditional senior leadership roles. Appointment description Trustees are responsible for setting the strategic direction of the Heritage Fund and the Memorial Fund, making sure public funding is used well and supporting the organisation to deliver its aims for heritage across the UK. Key responsibilities for Trustees of the National Heritage Memorial Fund and The National Lottery Heritage Fund: Help set the long-term strategy and priorities for the Heritage Fund and Memorial Fund. Understand the organisation’s work, the environment it operates in and the needs of the communities it serves. Make fair, evidence-based decisions about how funding is allocated and distributed. Oversee the work of committees and panels, making sure decisions are consistent with the Board’s strategy and responsibilities. Review business plans, budgets, annual reports and accounts, and ask constructive questions where needed. Make sure the organisation has effective governance, risk management and internal controls. Support positive organisational change and development. Hold the executive team to account for performance, delivery and use of public money. Build constructive relationships with stakeholders and support strong partnerships across the heritage sector and beyond. Ensure equality, diversity, inclusion are embedded at all levels of the organisation and across its work. Act in line with the organisation’s values and the standards expected of Board Members of Public Bodies. Additional responsibilities for the Chair of the Memorial Fund Panel: The Chair of the Memorial Fund Panel leads Panel meetings and supports the Board by helping it consider how the Memorial Fund can best protect important heritage at risk. Chair four Panel meetings each year, making sure discussions are focused, inclusive and well informed; Guide the Panel’s advice on how Memorial Fund money should be used to protect heritage of national importance; Help identify heritage that may be at risk and where the Memorial Fund may be able to make a difference; Draw on expert advice and different perspectives to support fair, evidence-based recommendations; and Work with Panel members, Trustees and staff to ensure advice is clear and useful to the Board. Term Length: 3 years Time Commitment: The overall expected time commitment is approximately 5 days a month. The Board usually meets 6-8 times a year, with each meeting lasting approximately six hours. Some meetings include project visits the day prior. Trustees are also expected to attend project openings, to represent the Heritage Fund and Memorial Fund in the media, and to speak on behalf of the organisation at public events in relation to the area or nation they represent. Trustees should allow time to read and consider papers before meetings and to provide comments or advice between meetings where needed. The Chair of the Memorial Fund Panel will be expected to attend 4 Memorial Fund Panel meetings per year. Location: Board meetings rotate between the three English areas and the other three home nations, with additional meetings in London where necessary. Hybrid or remote attendance options may be available, including as a reasonable adjustment. Occasional national travel may be required, with accessibility support provided where needed. Remuneration & Expenses: The Chair of the Memorial Fund Panel is remunerated at £10,500 per year. Trustees travel and subsistence costs that are necessarily and properly incurred during official business will be reimbursed in line with the Heritage Fund policy. Organisation description The National Heritage Memorial Fund was established in 1980 to save some of the UK’s finest heritage at risk of loss. Taken together, the treasures it saves form a permanent memorial to those who have given their lives for the UK. As a fund of last resort, the Memorial Fund provides financial assistance towards the acquisition, preservation and maintenance of some of the UK’s finest objects and landscapes. The Memorial Fund has an endowment that currently stands at approximately £71.4m and is in annual receipt of a £5m grant in aid from the government. In 1994, the Memorial Fund became the distributor of the heritage share of National Lottery money for good causes, which it now operates through The National Lottery Heritage Fund . Since its inception, the Heritage Fund has awarded over £9.2 billion to 48,900 projects across the UK from money raised by the National Lottery for good causes. The Heritage Fund currently receives 20% of good causes income; for the 2026/27 financial year this was approximately £370m. Our 10-year strategy, Heritage 2033, sets out the Heritage Fund’s ambitions to support projects of all sizes that connect people and communities to the UK’s heritage. Over the decade from 2023 the Heritage Fund is taking a longer-term view, investing in heritage for the future as well as for the present; investing in places, not just individual projects, to bring about benefits for people, places and the natural environment. Our vision is for heritage to be valued, cared for and sustained for everyone, now and in the future. Over the 10-year strategy, the Heritage Fund aims to invest £3.6 billion raised for good causes by National Lottery players to make a decisive difference for people, places and communities, strengthening and focusing support for the UK’s heritage using four investment principles: saving heritage; protecting the environment; inclusion, access and participation; and organisational sustainability. Board composition The National Heritage Memorial Fund was established by the National Heritage Act 1980 (NHA1980) and is vested in and administered by a body corporate known as the Trustees of the National Heritage Memorial Fund (the ‘Board of Trustees’). The functions of the Board of Trustees are set out principally in the NHA1980 (as amended) and the National Lottery etc. Act 1993 (NLA1993). Trustees are appointed by the Prime Minister. Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
+   "person_spec": "Person specification Back to top of page Essential criteria In your application, you should provide evidence of how you meet each of the essential criteria. We welcome evidence gained through volunteering, community activity, academic study, professional practice or lived experience. Knowledge: A strong interest in, and the capability to quickly build a working knowledge of, the remit, strategic priorities, and key challenges facing the Memorial Fund, the Heritage Fund, and the wider UK heritage sector, including the protection of built heritage, such as industrial heritage. Judgement: Demonstrates sound judgment across strategy, governance, and financial accountability by critically analysing complex information to deliver clear, evidence-based recommendations that align with the Fund's objectives. Equality: A demonstrable commitment to diversity, equality and inclusion; and factoring nationwide perspectives into all decision making. Stakeholder Engagement: Ability to build collaborative, trusting, and impactful professional relationships across a diverse range of senior stakeholders, with the confidence to influence and advise stakeholders. Communication: Strong communication and interpersonal skills with the ability to listen, accept challenges and constructively challenge others with clarity and respect. Additional Criteria Chair of the Memorial Fund Panel Chairing: Strong leadership and chairing skills, with the ability to foster constructive challenge, build consensus, and ensure meetings operate effectively. A wide-ranging understanding of the UK’s heritage, and the ability to draw on relevant knowledge and insight when considering strategic priorities, emerging issues and complex funding decisions. Desirable criteria The following expertise or experience could be helpful but is not essential: Place, communities and local delivery: Experience of working with local communities, for example through local government, on placemaking, community development, youth engagement or heritage projects. Heritage & public benefit funding: An understanding of how grants, funding, or community investment can create long-term impact for people, places and heritage. Heritage at risk or collections expertise: Knowledge or experience of heritage at risk such as collections, archives, museums, historic buildings, landscapes, conservation or cultural property.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-13",
+   "matches": [
+    {
+     "theme": "Heritage, museums, archives and the arts",
+     "score": 13,
+     "matched": [
+      "National Heritage Memorial Fund",
+      "archives",
+      "collections",
+      "cultural",
+      "heritage",
+      "museums"
+     ]
+    },
+    {
+     "theme": "Environment, ecology and land",
+     "score": 4,
+     "matched": [
+      "conservation",
+      "environment"
+     ]
+    }
+   ]
+  },
+  "9756": {
+   "id": "9756",
+   "title": "Trustee and Chair of the Audit and Risk Committee, National Heritage Memorial Fund",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9756",
+   "organisation": "National Heritage Memorial Fund/Heritage Lottery Fund (The National Lottery Heritage Fund)",
+   "sponsor_department": "Department for Digital, Culture, Media and Sport",
+   "location": "Various",
+   "sectors": "Culture, Media & Sport",
+   "skills": "Audit and Risk, Business, Communication",
+   "number_of_vacancies": "1",
+   "time_commitment": "5 day(s) per month",
+   "remuneration": "£13,500 per annum",
+   "length_of_term": "3 years",
+   "application_deadline": "Midday on 13 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "Midday on 13 January 2027",
+   "about": "About the appointment Back to top of page Introduction The Prime Minister wishes to appoint a new Trustee to the National Heritage Memorial Fund and The National Lottery Heritage Fund. In addition to their responsibilities as a Trustee, the successful candidate will serve as Chair of the Audit and Risk Committee. DCMS is committed to building Public Body Boards that reflect the UK’s breadth of perspective. We welcome applications from individuals of all backgrounds from across the country, including those from underrepresented groups such as people from ethnic minority backgrounds, a wide range of ages, and diverse lived experiences. We recognise that relevant experience can be gained through a variety of professional, community or lived experience routes. We welcome applicants who can demonstrate the required skills and the ability to contribute effectively at Board level, including those who have developed equivalent experience outside of traditional senior leadership roles. Appointment description Trustees are responsible for setting the strategic direction of the Heritage Fund and the Memorial Fund, making sure public funding is used well and supporting the organisation to deliver its aims for heritage across the UK. Key responsibilities for Trustees of the National Heritage Memorial Fund and The National Lottery Heritage Fund: Help set the long-term strategy and priorities for the Heritage Fund and Memorial Fund. Understand the organisation’s work, the environment it operates in and the needs of the communities it serves. Make fair, evidence-based decisions about how funding is allocated and distributed. Oversee the work of committees and panels, making sure decisions are consistent with the Board’s strategy and responsibilities. Review business plans, budgets, annual reports and accounts, and ask constructive questions where needed. Make sure the organisation has effective governance, risk management and internal controls. Support positive organisational change and development. Hold the executive team to account for performance, delivery and use of public money. Build constructive relationships with stakeholders and support strong partnerships across the heritage sector and beyond. Ensure equality, diversity, inclusion are embedded at all levels of the organisation and across its work. Act in line with the organisation’s values and the standards expected of Board Members of Public Bodies. Additional responsibilities for the Chair of the Audit and Risk Committee: The Chair of the Audit and Risk Committee leads the Committee’s work and helps the Board understand the organisation’s finances, risks, audit findings and governance controls. This includes making sure the Committee gives clear advice to the Board on: How key risks are identified, managed and reported, including financial, operational, governance, cyber security, fraud and compliance risks; Whether audit work is effective and whether issues raised by internal or external audit are properly addressed; Whether financial statements, annual reports and governance statements are clear, accurate and supported by appropriate assurance; and Whether controls, policies and processes are strong enough to support good decision-making and protect public money. The successful candidate will chair four Committee meetings each year, making sure discussions are focused, inclusive and well informed. Term Length: 3 years Time Commitment: The overall expected time commitment is approximately 5 days a month. The Board usually meets 6-8 times a year, with each meeting lasting approximately six hours. Some meetings include project visits the day prior. Trustees are also expected to attend project openings, to represent the Heritage Fund and Memorial Fund in the media, and to speak on behalf of the organisation at public events in relation to the area or nation they represent. Trustees should allow time to read and consider papers before meetings and to provide comments or advice between meetings where needed. The Chair of the Audit and Risk Committee will be expected to attend 4 Audit and Risk Committee meetings per year. Location: Board meetings rotate between the three English areas and the other three home nations, with additional meetings in London where necessary. Hybrid or remote attendance options may be available, including as a reasonable adjustment. Occasional national travel may be required, with accessibility support provided where needed. Remuneration & Expenses: The Chair of the Audit and Risk Committee is remunerated at £13,500 per year. Trustees travel and subsistence costs that are necessarily and properly incurred during official business will be reimbursed in line with the Heritage Fund policy. Organisation description The National Heritage Memorial Fund was established in 1980 to save some of the UK’s finest heritage at risk of loss. Taken together, the treasures it saves form a permanent memorial to those who have given their lives for the UK. As a fund of last resort, the Memorial Fund provides financial assistance towards the acquisition, preservation and maintenance of some of the UK’s finest objects and landscapes. The Memorial Fund has an endowment that currently stands at approximately £71.4m and is in annual receipt of a £5m grant in aid from the government. In 1994, the Memorial Fund became the distributor of the heritage share of National Lottery money for good causes, which it now operates through The National Lottery Heritage Fund . Since its inception, the Heritage Fund has awarded over £9.2 billion to 48,900 projects across the UK from money raised by the National Lottery for good causes. The Heritage Fund currently receives 20% of good causes income; for the 2026/27 financial year this was approximately £370m. Our 10-year strategy, Heritage 2033, sets out the Heritage Fund’s ambitions to support projects of all sizes that connect people and communities to the UK’s heritage. Over the decade from 2023 the Heritage Fund is taking a longer-term view, investing in heritage for the future as well as for the present; investing in places, not just individual projects, to bring about benefits for people, places and the natural environment. Our vision is for heritage to be valued, cared for and sustained for everyone, now and in the future. Over the 10-year strategy, the Heritage Fund aims to invest £3.6 billion raised for good causes by National Lottery players to make a decisive difference for people, places and communities, strengthening and focusing support for the UK’s heritage using four investment principles: saving heritage; protecting the environment; inclusion, access and participation; and organisational sustainability. Board composition The National Heritage Memorial Fund was established by the National Heritage Act 1980 (NHA1980) and is vested in and administered by a body corporate known as the Trustees of the National Heritage Memorial Fund (the ‘Board of Trustees’). The functions of the Board of Trustees are set out principally in the NHA1980 (as amended) and the National Lottery etc. Act 1993 (NLA1993). Trustees are appointed by the Prime Minister. Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
+   "person_spec": "Person specification Back to top of page Essential criteria In your application, you should provide evidence of how you meet each of the essential criteria. We welcome evidence gained through volunteering, community activity, academic study, professional practice or lived experience. Knowledge: A strong interest in, and the capability to quickly build a working knowledge of, the remit, strategic priorities, and key challenges facing the Memorial Fund, the Heritage Fund, and the wider UK heritage sector, including the protection of built heritage, such as industrial heritage. Judgement: Demonstrates sound judgment across strategy, governance, and financial accountability by critically analysing complex information to deliver clear, evidence-based recommendations that align with the Fund's objectives. Equality: A demonstrable commitment to diversity, equality and inclusion; and factoring nationwide perspectives into all decision making. Stakeholder Engagement: Ability to build collaborative, trusting, and impactful professional relationships across a diverse range of senior stakeholders, with the confidence to influence and advise stakeholders. Communication: Strong communication and interpersonal skills with the ability to listen, accept challenges and constructively challenge others with clarity and respect. Additional Criteria Chair of the Audit and Risk Committee Audit & Risk: demonstrable oversight or expertise in finance, audit and risk management, with the ability to ensure effective governance frameworks are in place. Chairing: Strong leadership and chairing skills, with the ability to foster constructive challenge, build consensus, and ensure meetings operate effectively. Desirable criteria The following expertise or experience could be helpful but is not essential: Place, communities and local delivery: Experience of working with local communities, for example through local government, on placemaking, community development, youth engagement or heritage projects. Heritage & public benefit funding: An understanding of how grants, funding, or community investment can create long-term impact for people, places and heritage. Heritage at risk or collections expertise: Knowledge or experience of heritage at risk such as collections, archives, museums, historic buildings, landscapes, conservation or cultural property.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-13",
+   "matches": [
+    {
+     "theme": "Heritage, museums, archives and the arts",
+     "score": 13,
+     "matched": [
+      "National Heritage Memorial Fund",
+      "archives",
+      "collections",
+      "cultural",
+      "heritage",
+      "museums"
+     ]
+    },
+    {
+     "theme": "Business, finance and governance",
+     "score": 8,
+     "matched": [
+      "audit and risk",
+      "finance",
+      "investment",
+      "leadership"
+     ]
+    },
+    {
+     "theme": "Environment, ecology and land",
+     "score": 4,
+     "matched": [
+      "conservation",
+      "environment"
+     ]
+    }
+   ]
+  },
+  "9710": {
+   "id": "9710",
+   "title": "Members of the Migration Advisory Committee",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9710",
+   "organisation": "Migration Advisory Committee",
+   "sponsor_department": "Home Office",
+   "location": "Various",
+   "sectors": "Public Administration",
+   "skills": "Business, Communication",
+   "number_of_vacancies": "3",
+   "time_commitment": "2 day(s) per month",
+   "remuneration": "£500 per day",
+   "length_of_term": "3 years",
+   "application_deadline": "10am on 18 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "10am on 18 January 2027",
+   "about": "About the appointment Back to top of page Introduction The MAC advises the government on a range of migration policy issues, offering independent evidence-based advice. It has established a world-class reputation for the quality of its advice and its influential role in the system. The MAC aims to deliver high-quality evidence-based reports and policy advice in response to commissions from the Government. The MAC also operates its own research programme to improve and broaden the existing evidence base on issues related to migration. To date the advice of the Committee has included impacts of migration; salary requirements of work visa routes; financial requirements for the family visa route; and reviewing the graduate visa route. The MAC’s advice also informs the compilation of the Temporary Shortage List for work visas. The MAC’s current terms of reference can be found here The MAC is supported by a secretariat, which is primarily based in London, though has some team members across the UK. The Committee has produced numerous reports since its inception. The full set of MAC reports is available here. Appointment description Job Title: Member of the Migration Advisory Committee (MAC) Roles Available: Three Remuneration: The roles are remunerated at £500 per day, based on two days per month. In addition, Members are expected to attend four committee meetings per year. Appointment: An initial term of three years Location: Flexible. However, frequent travel to central London is a requirement of the role, as is occasional site visits to employers and employer bodies across the UK. The MAC meets each month (12 times per year), Meetings take place in central London on alternate months and are held online on other months. Employer site visits may be required to any part of the UK. Reasonable travel and subsistence expenses will be reimbursed in line with Home Office policy. Reporting to: Home Secretary (via the MAC Chair) Purpose: This is a high-profile opportunity to contribute to independent advice that directly informs UK migration and labour market policy. The Committee consists of a Chair, Deputy Chair and 4 members. The Committee is supported by the secretariat that is a civil service team of c.30 that support and deliver the work of the committee. Members should satisfy themselves that the MAC’s advice is comprehensible from the point of view of a lay person and that the implications of any uncertainties concerning that basis of the MAC’s advice are fully explained. Responsibilities Members of the MAC are appointed as individuals to undertake duties on behalf of the MAC, not as representatives of their profession, employer, or interest group. Members are appointed on a personal basis, even if they may be members of other bodies. If a member declares an organisation’s views rather than a personal view, they should make it clear at the time of declaring that view. Committee members are expected to: • attend and contribute at MAC meetings. • examine and challenge, if necessary, the assumptions on which advice is formulated. • ensure that the MAC has the opportunity to consider the available evidence on a given issue; contrary views and, where appropriate, the concerns and values of corporate partners before a decision is taken. • advise on how the MAC’s research budget should be spent. • act with a presumption of openness. • declare any conflicts of interest and these will be published in line with MAC transparency arrangements. • The performance of Committee members will be reviewed annually, with reappointment subject to satisfactory performance and compliance with the Governance Code on Public Appointments. This appointment and any reappointments must be compliant with the principles set out in the Governance Code on Public Appointments Committee members must always follow public service values by: • adhering to the Code of Conduct for Board Members of Public Bodies. • being accountable, through Ministers, to Parliament and to the public for the activities of the MAC and for the standard of advice that it provides. • not misusing information gained in the course of public service for personal gain or political purpose, nor seeking to use the opportunity of public service to promote their private interests or those of connected persons, firms, businesses or other organisations. • not holding any paid or high-profile unpaid posts in a political party or engaging in specific political activities on matters directly affecting the work of the MAC. • comply at all times with the Nolan Principles of Public Life as well as rules relating to the use of public funds and to conflicts of interest. • comply with the sponsoring department’s rules on the acceptance of gifts and hospitality, and of business appointments. • act in good faith and in the best interests of the MAC. • ensure that they act in accordance with the MAC Framework Document. Organisation description The MAC is an independent, non-statutory, non-time limited, non-departmental public body that advises the government on migration issues. Board composition The MAC is currently made up of a Chair, Deputy Chair and three additional members. An ex-officio member from the Home Office is also represented on the Committee. The MAC is currently comprised of: Professor Jackie Wahba OBE (MAC Chair) Dr Madeleine Sumption MBE (Deputy Chair) Professor Jo Swaffield OBE (Member) Professor Dina Kiwan (Member) Professor Sergi Pardos-Prado (Member) Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
+   "person_spec": "Person specification Back to top of page Essential criteria • Strong analytical capability, with ability to interpret complex evidence. • Expertise in relevant fields (e.g. labour market economics, regional labour markets, migration, or quantitative social science). • Ability to contribute independently and objectively to committee discussions. • Experience of working at a senior level or in academia, policy, or research. • Strong communication and influencing skills, including the ability to challenge constructively. Desirable criteria • Experience of advising Government or working in a policy environment. • Experience of operating at board / committee level. • Understanding of UK labour market and migration system. • Ability to engage with stakeholders across government, industry, and academia. • Experience of reviewing or producing published analytical reports.",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-18",
+   "matches": []
+  },
+  "9709": {
+   "id": "9709",
+   "title": "Deputy Chair of the Migration Advisory Committee",
+   "url": "https://apply-for-public-appointment.service.gov.uk/roles/9709",
+   "organisation": "Migration Advisory Committee",
+   "sponsor_department": "Home Office",
+   "location": "Various",
+   "sectors": "Public Administration",
+   "skills": "Business, Communication",
+   "number_of_vacancies": "1",
+   "time_commitment": "2 day(s) per week",
+   "remuneration": "£60,000 per annum",
+   "length_of_term": "3 years",
+   "application_deadline": "10am on 18 January 2027",
+   "opening_date": "16 December 2026",
+   "deadline": "10am on 18 January 2027",
+   "about": "About the appointment Back to top of page Introduction The MAC advises the government on a range of migration policy issues, offering independent evidence-based advice. It has established a world-class reputation for the quality of its advice and its influential role in the system. The MAC aims to deliver high-quality evidence-based reports and policy advice in response to commissions from the Government. The MAC also operates its own research programme to improve and broaden the existing evidence base on issues related to migration. To date the advice of the Committee has included impacts of migration; salary requirements of work visa routes; financial requirements for the family visa route; and reviewing the graduate visa route. The MAC’s advice also informs the compilation of the Temporary Shortage List for work visas. The MAC’s current terms of reference can be found here . The MAC is supported by a secretariat, which is primarily based in London, though has some team members across the UK. The Committee has produced numerous reports since its inception. The full set of MAC reports is available here. Appointment description Job Title: Deputy Chair of the Migration Advisory Committee (MAC) Appointment: Minimum 2 days per week with flexible arrangement. Remuneration: £150,000 per annum (pro-rata), £60,000 based on 2 days per week worked Reporting to: Home Secretary through the Minister for Migration and Citizenship Location: Flexible. However, frequent travel to central London is a requirement of the role, as is occasional site visits to employers and employer bodies across the UK. The MAC meets each month (12 times per year), Meetings take place in central London on alternate months and are held online on other months. Employer site visits may be required to any part of the UK. Reasonable travel and subsistence expenses will be reimbursed in line with Home Office policy. Purpose The MAC Chair, appointed by the Home Secretary, is responsible for leading the Committee in the delivery of its responsibilities. This is a high-profile role on a key government delivery priority, and the Chair will be a key adviser in helping to shape Government policy. The role of Deputy Chair was established to strengthen the MAC’s capacity to deliver an expanded work programme and to support the Chair to oversee the operation of the Committee. The Deputy Chair reports to the Chair and will play a key role in supporting effective working relationships within the Committee, across the secretariat (Civil Service teams of c.30 that support and deliver work of the committee) and with UK Government departments, devolved governments, and independent bodies (e.g. the Labour Market Engagement Group (LMEG)), to provide executive analytical input, and to offer strategic leadership. Responsibilities The Deputy Chair is appointed as an individual and not as a representative for any particular profession, employer or interest group. They will always work in the public interest, considering all issues from an independent perspective and on merit. If the Deputy Chair declares an organisation’s views rather than a personal view, they should make it clear at the time of declaring that view. The Deputy Chair has responsibility for supporting the Chair to provide effective leadership of the MAC. The Deputy Chair is expected to attend all MAC meetings, excepting occasions of illness or personal emergency. In addition, the Deputy Chair will provide input to improve the evidence and assurance to the Chair and Committee, supporting robust, evidence-based decision-making. The role includes working collaboratively with the Secretariat to ensure delivery of high-quality analysis, while maintaining oversight of how effectively the Committee uses its staff and wider resources. The Deputy Chair will support the Chair in upholding high standards of governance, including regularity and propriety, ensuring that Committee processes are inclusive, transparent, and that a full range of views is properly considered in decision-making. The Deputy Chair will do this by: • Shaping strategic direction. • Overseeing the operation and output of the MAC (in collaboration with the Chair, Committee, and Secretariat). • Providing executive analytical input and leadership on specific commissions • Developing links with Skills England, the Industrial Strategy Advisory Council and DWP as part of the new LME Group to support a coherent approach to skills, migration and labour market policy. • Supporting further engagement with the nations and regions of the UK as part of the MAC’s wider work programme. • Supporting the Chair in chairing MAC meetings in the case of the Chair’s absence, and in the case of the Chair’s longer-term absence taking on further delegated responsibilities to ensure the smooth running of the Committee. • Speaking on behalf of the MAC to the press or the public or being interviewed by journalists and broadcast media as arranged by the Secretariat. • Ensuring the MAC acts in accordance with its Framework document and with Home Office corporate policies and guidance except where an exception is notified in accordance with this document. In addition, the Deputy Chair, like all Committee members, is expected to: • attend and contribute at MAC meetings. • examine and challenge, if necessary, the assumptions on which advice is formulated. • ensure that the MAC has the opportunity to consider the available evidence on a given issue; contrary views and, where appropriate, the concerns and values of corporate partners before a decision is taken. • advise on how the MAC’s research budget should be spent. • act with a presumption of openness. • ensure that they act in accordance with the MAC’s Framework document. • declare any conflicts of interest and these will be published in line with MAC transparency arrangements. The performance of the Deputy Chair will be reviewed annually, with reappointment subject to satisfactory performance and compliance with the Governance Code on Public Appointments. This appointment and any reappointments must be compliant with the principles set out in the Governance Code on Public Appointments. The Deputy Chair must always follow public service values by: • adhering to the Code of Conduct for Board Members of Public Bodies. • following the Seven Principles of Public Life set out by the Committee on Standards in Public Life. • being accountable, through Ministers, to Parliament and to the public for the activities of the MAC and for the standard of advice that it provides. • not misusing information gained in the course of public service for personal gain or political purpose, nor seeking to use the opportunity of public service to promote their private interests or those of connected persons, firms, businesses, or other organisations. • not holding any paid or high-profile unpaid posts in a political party or engaging in specific political activities on matters directly affecting the work of the MAC. Organisation description The MAC is an independent, non-statutory, non-time limited, non-departmental public body that advises the government on migration issues. Board composition The MAC is currently made up of a Chair, Deputy Chair and three additional members. An ex-officio member from the Home Office is also represented on the Committee. The MAC is currently comprised of: Professor Jackie Wahba OBE (MAC Chair) Dr Madeleine Sumption MBE (Deputy Chair) Professor Jo Swaffield OBE (Member) Professor Dina Kiwan (Member) Professor Sergi Pardos-Prado (Member) Regulation of appointment This post is regulated by the Commissioner for Public Appointments. For more information, please refer to the Commissioner’s website",
+   "person_spec": "Person specification Back to top of page Essential criteria It is essential that you provide in your supporting statement evidence and proven examples against each of the selection criteria in the ‘Required skills and experience’ section below. These responses will be further developed and explored with those candidates invited for interview. Required skills and experience • Experience: a strong track record of delivery on significant labour markets or migration economics issues within the private, public or voluntary sectors. • Leadership: The ability to work with others to set strategic vision and drive forward priorities of the Department and MAC, protect independence, and harness and develop the skills of a diverse team. • Knowledge: a clear understanding of the work and challenges of the MAC and the context within which it operates. • Analytical expertise: Excellent economics and quantitative analytical skills, with the ability to design, conduct, and interpret both quantitative and qualitative research, and to make clear and objective evidence-based recommendations to support the delivery of the MAC's objectives. • Collaboration: ability to work closely with the MAC, Secretariat and other key stakeholders, providing support, constructive challenge, and assurance as appropriate. • Communication: strong communication and interpersonal skills with the ability to listen, accept challenge and constructively challenge others in discussions with clarity and respect. • Relationship building: ability to build strong stakeholder relationships, including with Ministers and Senior Government officials and external stakeholders. • Influence: The ability to speak with confidence and authority on matters relating to migration in the public sphere, to maintain a public and media profile which advocates for the role of evidence in migration policy. In addition to the ‘Required skills and experience’ criteria above, candidates when giving examples should be able to incorporate demonstrable experience in their statement of at least one of the following areas below: • Experience of advising Government or working in a policy environment. Desirable criteria • Experience of advising Government or working in a policy environment. • Experience of operating at board / committee level. • Understanding of the UK labour market and migration system. • Ability to engage with stakeholders across government, industry, and academia. • Experience of reviewing or producing published analytical reports",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "deadline_iso": "2027-01-18",
+   "matches": [
+    {
+     "theme": "Education and skills",
+     "score": 8,
+     "matched": [
+      "Skills England",
+      "skills"
      ]
     }
    ]
   }
  },
- "updated": "2026-12-16T08:46:39+00:00"
+ "updated": "2026-12-16T16:13:00+00:00"
 }

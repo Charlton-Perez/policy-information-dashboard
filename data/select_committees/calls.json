@@ -1,0 +1,642 @@
+{
+ "calls": {
+  "8790": {
+   "id": "8790",
+   "title": "Biosecurity and animal welfare",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/8790/",
+   "opened": "2025-01-09",
+   "deadline_iso": null,
+   "deadline_time": null,
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence.",
+   "scope": "Animal and plant diseases and pests have far-reaching impacts on the environment, agricultural and horticultural sectors, trade, human health, animal welfare, and the food that we eat. The UK’s animal and plant biosecurity capability is in a period of significant change: the Animal and Plant Health Agency’s critical infrastructure – notably its Weybridge headquarters – is partway through a muti-billion pound transformation project, a new regime of sanitary and phytosanitary (SPS) checks on goods from the EU is being implemented, and the UK is adapting to changed access to surveillance, people and skills. In this context, the Government has made ambitious animal welfare commitments and is seeking an SPS or veterinary agreement with the EU. This inquiry will provide consistent scrutiny of ongoing and emerging issues and opportunities relating to animal and plant health. The Committee will call for evidence on a regular basis and produce iterative and focused reports throughout the inquiry. Topics for scrutiny may include, but are not limited to: animal welfare; biosecurity at the border; implementation of the Border Target Operating Model; One Health approach to biosecurity; potential SPS agreement with the EU; skills and workforce planning in relevant professions (such as the veterinary sector); the impact of pests, diseases and biosecurity measures on farmers and the food supply chain; the resourcing and work of the Animal and Plant Health Agency; threats to UK forestry, including pests and diseases, and the risk of ecosystem collapse; threat-specific scrutiny, such as in response to an outbreak or an ongoing priority such as tackling antimicrobial resistance; UK Biological Security Strategy. Read the ‘biosecurity at the border’ call for evidence here .",
+   "committees": [
+    "Environment, Food and Rural Affairs Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Agriculture, food and nutrition",
+     "score": 17,
+     "matched": [
+      "Animal and Plant Health Agency",
+      "Environment, Food and Rural Affairs Committee",
+      "agricultural",
+      "animal welfare",
+      "rural"
+     ]
+    },
+    {
+     "theme": "Environment, ecology and land",
+     "score": 10,
+     "matched": [
+      "Environment, Food and Rural Affairs Committee",
+      "ecosystem",
+      "environment",
+      "forestry"
+     ]
+    }
+   ]
+  },
+  "8885": {
+   "id": "8885",
+   "title": "Electronic voting",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/8885/",
+   "opened": "2025-01-29",
+   "deadline_iso": "2027-01-29",
+   "deadline_time": "17:00",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 5:00pm on 29 January 2027 .",
+   "scope": "When a division is called in the House of Commons, Members present on the Estate who wish to cast a vote must then proceed to the division lobbies located adjacent to the Chamber to do so. During the Covid-19 pandemic, due to social distancing requirements, Members were able to vote electronically in some divisions in the House (then known as ‘remote voting’), but these arrangements lapsed in mid-2021 alongside other pandemic-era procedures. Several other legislatures around the world – including the House of Lords – currently operate some form of electronic voting arrangements, therefore providing different models that could be compared to those in the House of Commons which require a physical presence in a certain location for a valid vote to be cast. This inquiry will look at the pros and cons of the current operation of divisions in the House of Commons and the potential merits and pitfalls of introducing electronic voting arrangement for divisions in the House.",
+   "committees": [
+    "Procedure Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "9703": {
+   "id": "9703",
+   "title": "Land use and nature",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/9703/",
+   "opened": "2026-03-18",
+   "deadline_iso": "2027-01-15",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 15 January 2027 .",
+   "scope": "The UK Government has set numerous goals related to habitat restoration under the Environmental Improvement Plan, much of which of hoped to be achieved through the Government’s Environmental Land Management Schemes. The Government has also set several ambitious targets through its housebuilding programme and plans for net zero energy generation. All of these priorities have implications for the use of land. Given that agriculture represents around 70% of England’s land use, it is farmers and growers that are most likely to be impacted by these priorities. Changes to land use will offer opportunities but also present risks, particularly given the pressures that the agricultural sector is already under. Access to nature is also important, with some areas and communities lacking access to quality green and blue spaces which are vital for physical and mental health. However, public access can also present challenges to landowners and the environment. This long-term thematic inquiry will consider these trade-offs and how the Government and other public bodies manage them. It will consider how the Government is looking to restore habitats and make progress towards international commitments to protect 30% of land by 2030. The Committee will call for evidence on a regular basis and produce iterative and focused reports throughout the inquiry. Topics for scrutiny may include, but are not limited to: Restoration of different habitats, such as heathland, wetlands and forest Protected sites National parks and landscapes The design and implementation of the Land Use Framework Rights of way Urban green spaces Land use in the agricultural sector If you have information or evidence which may be of interest to the Committee, please contact: efracom@parliament.uk",
+   "committees": [
+    "Environment, Food and Rural Affairs Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Environment, ecology and land",
+     "score": 13,
+     "matched": [
+      "Environment, Food and Rural Affairs Committee",
+      "environment",
+      "environmental",
+      "land use"
+     ]
+    },
+    {
+     "theme": "Agriculture, food and nutrition",
+     "score": 11,
+     "matched": [
+      "Environment, Food and Rural Affairs Committee",
+      "agricultural",
+      "agriculture",
+      "rural"
+     ]
+    }
+   ]
+  },
+  "9705": {
+   "id": "9705",
+   "title": "Experiences of women in live comedy",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/9705/",
+   "opened": "2026-03-19",
+   "deadline_iso": "2026-12-16",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee wants to hear your views. We welcome submissions from anyone with answers to the questions in the call for evidence. You can submit evidence until 11:59pm on 16 December 2026 .",
+   "scope": "The Women and Equalities Committee is examining the experiences of women in live comedy. This includes exploring the barriers women face in building and sustaining careers in live comedy, including the particular challenges experienced by disabled women, women from minority ethnic backgrounds, LGBT+ women and those from working‑class backgrounds. The inquiry will also look at the challenges women face due to being self‑employed and/or freelancers within the sector. In addition, the inquiry is considering the extent and nature of abuse and harassment in the sector, the support available to those affected, and how reports are handled by the industry. The inquiry aims to identify steps Government and industry bodies can take to improve women’s experiences in live comedy.",
+   "committees": [
+    "Women and Equalities Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "9911": {
+   "id": "9911",
+   "title": "DWP follow-up: Autumn 2026",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/9911/",
+   "opened": "2026-07-03",
+   "deadline_iso": "2027-01-03",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 3 January 2027 .",
+   "scope": "In 2024-25, underpayments of benefits by the Department for Work and Pensions (DWP) had risen to £4.9 billion, up from £4.2 billion in the previous year. Disability benefits showed significantly higher rates of underpayment than other benefits. Overpayments of £9.5 billion were reported in the Department for Work and Pensions’ accounts, a reduction from £9.7 billion in the previous year. Universal Credit continued to account for the majority of these. The PAC has a longstanding interest in scrutinising the work of the DWP. Its 2026 report into how DWP tackles fraud and error in benefit expenditure warned the Department over its extensive new bank account checking powers, while also highlighting the unacceptable finding that levels of fraud and error have now rendered its financial accounts qualified for almost four decades. A report from the PAC into the DWP in the same year warned that people risked being pushed into poverty by the Department’s continuing unacceptably poor service, with unacceptable waits faced by those awaiting their Personal Independent Payments to be processed. In summer 2026, the National Audit Office (NAO) will publish its report on the DWP’s accounts for 2025-26. Separately, in autumn, it will also publish its report into the DWP’s approach to innovation, which will seek to highlight lessons and areas of good practice in this area. Proceeding from the NAO’s report, the PAC will take evidence from senior DWP officials on likely topics including DWP’s ongoing efforts to reduce fraud and error, including the extent of official error as well as claimant error and fraud, the Department’s organisational culture, and its vision for the role of innovation in its work. The Committee will welcome written evidence on these issues in due course. Please look at the requirements for written evidence submissions and note that the Committee cannot accept material as evidence that is published elsewhere. The Committee decides what information to publish and how. You can request anonymity or confidentiality when you send evidence, but it is for the Committee to say whether it will agree.It may treat submissions confidentially, even where you have not requested this. Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10013": {
+   "id": "10013",
+   "title": "AI adoption, safety and governance",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10013/",
+   "opened": "2026-09-30",
+   "deadline_iso": "2027-01-10",
+   "deadline_time": "23:00",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:00pm on 10 January 2027 .",
+   "scope": "The UK’s ability to maximise the benefits of AI depends on its ability to manage the risks. As models become more capable, can testing, safeguards and public oversight keep pace? Who can intervene when a model is unsafe, and who is accountable when things go wrong? This long-term thematic inquiry will examine how the UK can support AI adoption while protecting the public and national security. It will investigate whether government, independent testers and safety bodies have the access, expertise and powers they need to identify dangerous capabilities and prevent harm. It will examine the responsibilities of AI companies and whether voluntary commitments provide sufficient protection or mandatory rules are needed. Read the full terms of reference for more detail about the inquiry.",
+   "committees": [
+    "Business, Innovation, Science and Trade Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Research and innovation (sector-wide)",
+     "score": 8,
+     "matched": [
+      "Business, Innovation, Science and Trade Committee",
+      "innovation"
+     ]
+    }
+   ]
+  },
+  "10098": {
+   "id": "10098",
+   "title": "Private Members' Bills",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10098/",
+   "opened": "2026-11-11",
+   "deadline_iso": "2027-01-10",
+   "deadline_time": "09:00",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 9:00am on 10 January 2027 .",
+   "scope": "The cross-party Modernisation Committee is holding an inquiry Private Members' Bills, as part of its ongoing work on how time is used in the Commons. Private Members’ Bills can be introduced by MPs who are not Government Ministers, often known as backbench MPs. It’s up to the MP to choose the topic of the Bill. There are three ways in which an MP can introduce a Private Members' Bill: via the ballot, as a ten-minute-rule bill and as a presentation bill. Ballot bills have the best chance of becoming law, as they get priority for the limited amount of debating time available for Private Members’ Bills. As part of this inquiry, the Modernisation Committee will explore whether the amount of time allocated for considering Private Members’ Bills is right, as well as the advantages and disadvantages of debating these Bills on Fridays, and what the procedural implications would be of moving these debates to another day would be. The Committee will also investigate the effectiveness of the ballot and the use of presentation bills and Ten-Minute Rule bills as mechanisms for introducing and progressing Private Members’ Bills. The inquiry is focused on the process for Private Members’ Bills, rather than on the merits of individual Bills. Read the call for evidence for more detail about the inquiry .",
+   "committees": [
+    "Modernisation Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10109": {
+   "id": "10109",
+   "title": "Future of UK compute in the age of AI",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10109/",
+   "opened": "2026-11-11",
+   "deadline_iso": "2027-01-15",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 15 January 2027 .",
+   "scope": "",
+   "committees": [
+    "Science and Technology Committee"
+   ],
+   "house": "Lords",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Research and innovation (sector-wide)",
+     "score": 8,
+     "matched": [
+      "Science and Technology Committee",
+      "science and technology"
+     ]
+    }
+   ]
+  },
+  "10113": {
+   "id": "10113",
+   "title": "The higher education sector's financial crisis",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10113/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-03",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 3 January 2027 .",
+   "scope": "The higher education sector is facing a financial crisis. A combination of issues including a fall in the number of international students and a reduction of government grants has placed increasing pressure on the sector. In 2025, the Office for Students (OfS) identified 71 providers at risk of failure within three years, compared to 10 in 2021. It also found that nearly 60% of providers are not making sufficient cashflow to make their debt payments. In 2022 , the Public Accounts Committee (PAC) found that higher education providers faced long-term systemic pressures on their financial sustainability and viability. In its report the PAC questioned whether the OfS was alive to the level of risk financial risk institutions faced, and raised concerns about the threat this could pose to students. The Committee raised similar concerns in 2018 , when it reported on the challenges facing alternative higher education providers, which it feared could leave students exposed to risks when providers fail financially. A report from the National Audit Office (NAO), expected in Winter 2026/27, will set out how effective current regulations are likely to be in the event of provider failure in the higher education market. Building on the NAO’s report, the PAC will hear evidence from witnesses, including senior officials from the Department for Education (DfE) and OfS, with questions likely to test how prepared the DfE and OfS are to manage possible failure. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Education and skills",
+     "score": 13,
+     "matched": [
+      "Department for Education",
+      "Office for Students",
+      "higher education"
+     ]
+    }
+   ]
+  },
+  "10116": {
+   "id": "10116",
+   "title": "School funding: government oversight and support",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10116/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-13",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 13 January 2027 .",
+   "scope": "In 2025-26, schools received £71 billion in funding from the Department for Education (DfE). In 2025, the DfE established a new programme, Maximising Value for Pupils, which aims to support schools to get the best value for money across four pillars: commercial, assets, workforce and developing capability. The Public Accounts Committee (PAC) has previously reported on similar programmes across other Departments, including the Home Office in 2026, warning that transparent police finances and performance must replace government’s light touch oversight. Its 2025 report on addressing the teacher workforce shortage recommended government look at pay and working conditions to address the problem. A report from the National Audit Office will (NAO), expected in winter 2026/27 , will examine the work the DfE is conducting to help schools to get the most from their resources. Proceeding from the NAO’s report, the PAC will hear evidence from witnesses, including senior DfE officials, on the guidance being provided to schools to ensure they achieve value for money for funding. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Education and skills",
+     "score": 9,
+     "matched": [
+      "Department for Education",
+      "schools",
+      "teacher"
+     ]
+    }
+   ]
+  },
+  "10115": {
+   "id": "10115",
+   "title": "Quality of social housing",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10115/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-08",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 8 January 2027 .",
+   "scope": "Social housing provides 4.5 million homes in England, with around one in six households, or 9 to 10 million people, living in the social rented sector. By law, social landlords must ensure homes meet the Decent Homes Standard. However, in 2023, almost 400,000 homes did not meet this standard. Poor-quality housing can have serious consequences for tenants’ safety, be detrimental to their health and negatively impact their quality of life. Since 2022, the Public Accounts Committee (PAC) has published a series of reports on the rental sector in England. Reports range from the appalling impact of delays in the remediation of dangerous cladding , to the abject failure of the faulty energy efficiency installations made under the Energy Company Obligation scheme. The PAC's report on the Affordable Homes Programme raised concerns about the lack of detail provided by the government about the quality of the houses built under this scheme. A report from the National Audit Office (NAO), expected in Winter 2026/27, will examine the quality of existing social housing in England and the likely impact of planned reforms to the sector. Proceeding from the NAO’s report, the PAC will hear evidence from witnesses including senior Ministry of Housing, Communities & Local Government officials. Questions will likely focus on efforts to build the sector’s resilience to persistent quality, safety and financial pressures. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Built environment, construction and real estate",
+     "score": 4,
+     "matched": [
+      "energy efficiency",
+      "housing"
+     ]
+    }
+   ]
+  },
+  "10123": {
+   "id": "10123",
+   "title": "Future of public service pensions",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10123/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-06",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 6 January 2027 .",
+   "scope": "The four largest unfunded public service pensions schemes - those for NHS employees, teachers, civil servants, and members of the Armed Forces - paid £46bn in pension benefits in 2025-26. Together, they have 3.4m active members. Around 55% of the UK’s 6.2m public sector workers, and 10% of the total UK workforce, are active members of one of the four schemes. In 2021, the Committee published its report into public sector pensions, which scrutinised the decision by HM Treasury to introduce reforms aimed at making public service pensions more sustainable and affordable, resulting in the McCloud judgment ruling parts of the reforms unlawful due to age discrimination. The Committee’s report found this was a £17bn mistake that would take generations to resolve, and was only part of a perfect storm brewing for public sector pension costs. For the past year, the Committee has also been scrutinising the transfer of the administration of the Civil Service Pension Scheme to Capita, and the chaos that followed. In Winter 2026/27, the National Audit Office (NAO) is expected to publish its report into the future of public service pensions, following a request from the Committee for it to carry out a value for money audit in this area. Proceeding from the NAO’s report, the report will take evidence from witnesses including senior Treasury officials on issues including how government is managing the affordability of pensions, and how schemes compare with each other and those in the wider labour market. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10141": {
+   "id": "10141",
+   "title": "Young people and work: the Milburn Review",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10141/",
+   "opened": "2026-11-19",
+   "deadline_iso": "2026-12-16",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 16 December 2026 .",
+   "scope": "Nearly one million young people aged 16-24 are not in education, employment or training (NEET). Alan Milburn's report, published on Tuesday, on resolving the UK’s NEET crisis called for a 'whole system reset' to deliver more employment opportunities for young people and get them into work. The Work and Pensions Committee has launched an inquiry to explore Milburn's recommendations and the impacts they could have in different regions and on different groups, ahead of the Government's response in the new year. The deadline for making written evidence submissions is 23.59 on Wednesday 16 December 2026 Read the call for evidence for more detail about the inquiry",
+   "committees": [
+    "Work and Pensions Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10139": {
+   "id": "10139",
+   "title": "Common Travel Area",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10139/",
+   "opened": "2026-11-19",
+   "deadline_iso": "2026-12-23",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 23 December 2026 .",
+   "scope": "The committee is undertaking an inquiry into the Common Travel Area, looking at issues of migration and movement across the CTA. It will examine topics such as information-sharing arrangements between the UK and Ireland, irregular migration across the land border and increased passport requirements by airline and ferry operators for travel within the CTA. Read our call for evidence here for more detail on the inquiry and how to contribute your views.",
+   "committees": [
+    "Northern Ireland Affairs Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10142": {
+   "id": "10142",
+   "title": "Post-legislative scrutiny of the Environment Act 2021",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10142/",
+   "opened": "2026-11-20",
+   "deadline_iso": "2026-12-31",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 31 December 2026 .",
+   "scope": "Following pre-legislative scrutiny of the Draft Environment (Principles and Governance) Bill from both the Environmental Audit Committee and the Environment, Food and Rural Affairs Committee, the Environment Act received Royal Assent on 9 November 2021. The Act creates a post-Brexit legal framework for environmental protection and governance in the UK. It was described by the then-Secretary of State as \"an example for the rest of the world to follow\", which would \"deliver the most ambitious environmental programme of any country on earth.\" On 3 November 2026, the Government published its Environment Act Post-Legislative Scrutiny Memorandum. Post-legislative scrutiny (PLS) is the practice of monitoring the implementation and evaluating the impact of laws. The aim is to ensure that laws benefit citizens in the way originally intended by lawmakers. It is recognised as an integral part of the legislative cycle. The Memorandum found that, while the Act has \"largely established the legal and institutional framework needed to deliver stronger environmental governance\", some delivery challenges remain. The Memorandum particularly highlights the pace of implementation, the maturity of delivery systems and the delay before environmental outcomes can be evidenced, as areas for further scrutiny. In response to this, the Environmental Audit Committee is launching a new, short inquiry on Post-Legislative Scrutiny of the Environment Act. To inform this work the committee is issuing a call for evidence to gather stakeholder views. The key questions this inquiry is seeking to answer are set out below. While the questions focus on high-level principles, we welcome respondents citing specific examples in their submissions. Read the call for evidence for more information about this inquiry, and to find out how to submit written evidence through the Committee's online evidence submission portal.",
+   "committees": [
+    "Environmental Audit Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Environment, ecology and land",
+     "score": 16,
+     "matched": [
+      "Environment, Food and Rural Affairs Committee",
+      "Environmental Audit Committee",
+      "environment",
+      "environmental"
+     ]
+    },
+    {
+     "theme": "Agriculture, food and nutrition",
+     "score": 6,
+     "matched": [
+      "Environment, Food and Rural Affairs Committee",
+      "rural"
+     ]
+    },
+    {
+     "theme": "Weather, climate and atmospheric science",
+     "score": 5,
+     "matched": [
+      "Environmental Audit Committee"
+     ]
+    }
+   ]
+  },
+  "10146": {
+   "id": "10146",
+   "title": "Technology in policing",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10146/",
+   "opened": "2026-11-25",
+   "deadline_iso": "2027-02-03",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 3 February 2027 .",
+   "scope": "Police forces use technology in a variety of ways, but the adoption and utilisation is not always consistent. The Government's police reform white paper states that the adoption of new technology \"varies markedly across forces\" and suggests that police forces are \"radically under-utilising\" technology and data. The Government proposes that the new National Police Service will deliver national procurement for technology and that as a result it will both save money through economies of scale, and \"enable the more rapid deployment of the latest technologies\". This inquiry will explore examples of new technologies currently in use in police forces, the potential uses and benefits of new technologies, and the extent to which proposals in the police reform white paper could improve the adoption of technology. The inquiry will also explore whether new technologies will improve the efficiency of policing, as well as the potential risks and required safeguards around new technologies.",
+   "committees": [
+    "Home Affairs Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10160": {
+   "id": "10160",
+   "title": "Homelessness, Temporary Accommodation and Human Rights",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10160/",
+   "opened": "2026-11-26",
+   "deadline_iso": "2027-01-17",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 17 January 2027 .",
+   "scope": "The Government has set out an ambitious programme of work to end homelessness in England, including a national strategy and a commitment to offer everyone rough sleeping with a route off the street by Christmas. Experiencing homelessness can have a profound and lasting impact on individuals, affecting their physical health, mental health, employment and education; and make it more difficult to engage with the very services necessary to build a stable foundation. Local authorities are tasked with coordinating and funding these services, alongside housing support, to relieve and prevent homelessness. This inquiry will bring a human rights lens to discussions on homelessness and temporary accommodation in England. Whilst the Government takes steps intended to reduce homelessness, we will focus on the ways in which the practical workings of the system may impact individuals’ human rights. In doing so, we hope to strengthen efforts to reduce homelessness and to help those responsible to prevent the most serious harms occurring.",
+   "committees": [
+    "Human Rights (Joint Committee)"
+   ],
+   "house": "Joint",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10169": {
+   "id": "10169",
+   "title": "Working class access to careers in the performing arts",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10169/",
+   "opened": "2026-11-27",
+   "deadline_iso": "2027-01-22",
+   "deadline_time": "11:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59am on 22 January 2027 .",
+   "scope": "The inquiry will examine the barriers people from working class backgrounds face in accessing and progressing in careers in the performing arts sector and how these vary by region and intersect with protected characteristics.",
+   "committees": [
+    "Women and Equalities Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10171": {
+   "id": "10171",
+   "title": "Department of Health and Social Care: 2027 update",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10171/",
+   "opened": "2026-11-30",
+   "deadline_iso": "2027-01-08",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 8 January 2027 .",
+   "scope": "The Comptroller and Auditor General of the National Audit Office qualified his opinions on the Department’s accounts for the five years to 2023-24 as a result of a number of different issues within both the Department itself and its wider group of organisations that form part of its accounts. Whilst a lot of these issues were due to the pandemic, the range and scale of them highlighted issues with oversight across the group, including financial and compliance issues. In 2024-25, the NAO issued a clean audit opinion on the DHSC’s accounts, providing assurance to Parliament on the financial statements, for the first time since 2018-19. A clean audit opinion was also issued in 2025-26. Proceeding from the NAO’s report on the DHSC’s 2025-26 accounts, and previous PAC work on DHSC issues, the PAC will take evidence from senior DHSC officials on topics including DHSC’s financial management. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10186": {
+   "id": "10186",
+   "title": "UK video games sector",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10186/",
+   "opened": "2026-12-04",
+   "deadline_iso": "2027-02-19",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 19 February 2027 .",
+   "scope": "The Digital, Culture, Media and Sport Committee has launched an inquiry examining the state of the video games industry and how it can be supported to continue its economic, cultural and technological contribution to the UK. The committee visited video game developers in Edinburgh and Dundee to hear first-hand about the opportunities and challenges faced by the sector, which directly generates £6bn a year for the UK economy and directly employs around 26,000 people. The committee also heard about the spillover benefits of games, meeting with Edinburgh-based GLITCHERS to see how its game Sea Hero Quest is supporting dementia research. MPs will examine how the government can best support video game producers, including small and independent studios, and look at what can be done to strengthen the sector’s position on the world stage, and attract, develop and retain talent. The inquiry will also investigate the effectiveness of safeguarding measures in keeping players, particularly children and young people, safe.",
+   "committees": [
+    "Digital, Culture, Media and Sport Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Heritage, museums, archives and the arts",
+     "score": 11,
+     "matched": [
+      "Culture, Media and Sport Committee",
+      "Digital, Culture, Media and Sport Committee",
+      "cultural"
+     ]
+    }
+   ]
+  },
+  "10161": {
+   "id": "10161",
+   "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10161/",
+   "opened": "2026-12-04",
+   "deadline_iso": "2026-12-21",
+   "deadline_time": "17:00",
+   "deadline_note": "The committee wants to hear your views. We welcome submissions from anyone with answers to the questions in the call for evidence. You can submit evidence until Monday 21 December 2026, by 5.00 pm.",
+   "scope": "The Government has published a draft of the National Policy Statement for Data Centres, which would provide the primary policy framework for decisions on \"nationally significant\" data centre developments in England. The Committee's inquiry will examine whether the draft NPS provides an appropriate, effective and proportionate framework for the delivery of nationally significant data centre infrastructure, taking into account relevant considerations such as energy demand, the environment and the economy. Read the call for evidence here , once the submission period is open from 9 am on Friday 4 December 2026.",
+   "committees": [
+    "National Policy Statement for Data Centres Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10174": {
+   "id": "10174",
+   "title": "Multilateral Aid",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10174/",
+   "opened": "2026-12-04",
+   "deadline_iso": "2027-01-10",
+   "deadline_time": "23:45",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:45pm on 10 January 2027 .",
+   "scope": "This inquiry will examine the UK's increasing reliance on multilateral organisations to deliver development assistance. The inquiry will consider the comparative effectiveness of multilateral and bilateral aid delivery, the impact and accountability of multilateral organisations, and the UK's role in shaping their priorities, governance, and reform. Read the call for evidence here",
+   "committees": [
+    "International Development Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10195": {
+   "id": "10195",
+   "title": "Foundational Chemicals and Materials",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10195/",
+   "opened": "2026-12-08",
+   "deadline_iso": "2027-02-12",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 12 February 2027 .",
+   "scope": "",
+   "committees": [
+    "Industry and Regulators Committee"
+   ],
+   "house": "Lords",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  },
+  "10188": {
+   "id": "10188",
+   "title": "Supporting young people not in education, employment or training (NEET) and narrowing the attainment gap",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10188/",
+   "opened": "2026-12-10",
+   "deadline_iso": "2027-01-29",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 29 January 2027 .",
+   "scope": "The Education Committee is launching an inquiry into young people who are not in education, employment or training (NEET) and the role of the education system in preventing disengagement and supporting successful transitions into further learning, training and employment.",
+   "committees": [
+    "Education Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Education and skills",
+     "score": 5,
+     "matched": [
+      "Education Committee"
+     ]
+    }
+   ]
+  },
+  "10197": {
+   "id": "10197",
+   "title": "Health and Work Participation",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10197/",
+   "opened": "2026-12-11",
+   "deadline_iso": "2027-02-05",
+   "deadline_time": "11:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59am on 5 February 2027 .",
+   "scope": "The Health and Social Care Committee is holding an inquiry on the role of NHS health services in providing support for people with common long term health conditions to remain in or return to work, specifically focusing on those who are risk of falling out of the workforce because of their health condition. Around 300,000 people with a health condition leave work each year, and health-related economic inactivity is estimated to cost the UK £212 billion a year. In its 10-Year Health Plan, the government recognises that keeping people in work is rarely an explicit aim of NHS care and commits to including service users’ employment goals in their care plans. The key question for the inquiry is: For those who want to work, how can the NHS better support people with common long term health conditions to stay in or return to the workplace? The inquiry will explore routine healthcare interactions, such as the fit note and the current fit note reform, in addition to specific interventions that have been designed to provide relevant health and work support for patients who are struggling, such as WorkWell and Health and Growth Accelerators. We invite written evidence from healthcare services, employers, voluntary sector organisations and other stakeholders. Do you have a long term health condition? Share your views and experience with us in our 10 minute survey. We are running an online survey for people with experience of managing a long term health condition while in work, or while trying to return to work. If you would like to share your personal experiences, please complete the survey rather than submitting written evidence.",
+   "committees": [
+    "Health and Social Care Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Psychology, language and health sciences",
+     "score": 5,
+     "matched": [
+      "Health and Social Care Committee"
+     ]
+    }
+   ]
+  },
+  "10190": {
+   "id": "10190",
+   "title": "Delivering a fair and efficient energy system",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10190/",
+   "opened": "2026-12-11",
+   "deadline_iso": "2027-02-19",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 19 February 2027 .",
+   "scope": "Recent power alerts from NESO has brought into sharp focus concerns over how the UK’s energy system is run. Our inquiry will investigate the distribution of network costs, the roles of the energy institutions, and how greater accountability and efficiency could help protect consumers and supply.",
+   "committees": [
+    "Energy Security and Net Zero Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Weather, climate and atmospheric science",
+     "score": 8,
+     "matched": [
+      "Energy Security and Net Zero Committee",
+      "net zero"
+     ]
+    }
+   ]
+  },
+  "10194": {
+   "id": "10194",
+   "title": "Stablecoins, \"Britcoin\" and Tokenisation",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10194/",
+   "opened": "2026-12-14",
+   "deadline_iso": "2027-01-25",
+   "deadline_time": "17:00",
+   "deadline_note": "The committee wants to hear your views. We welcome submissions from anyone with answers to the questions in the call for evidence. You can submit evidence until 5.00 pm, Monday 25 January 2027.",
+   "scope": "The UK Government and financial regulators have been working to modernise the UK financial system, including by exploring the role of stablecoins, a central bank digital currency (CBDC), and tokenisation. The Treasury Committee previously examined the benefits, risks and regulatory framework for these as part of its 2022-23 inquiry into digital assets. This inquiry will assess how the landscape has changed, examining the role of private stablecoins in the UK economy, the progress on a CBDC, especially the digital pound (“Britcoin”), and the potential benefits of tokenisation for financial markets. Read the call for evidence to find out more about this inquiry and submit written evidence.",
+   "committees": [
+    "Treasury Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-16",
+   "open": true,
+   "matches": []
+  }
+ },
+ "updated": "2026-12-16T16:14:40+00:00"
+}
