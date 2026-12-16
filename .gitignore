@@ -1,0 +1,6 @@
+public/
+__pycache__/
+*.pyc
+.DS_Store
+data/*/new_matches.md
+.venv/

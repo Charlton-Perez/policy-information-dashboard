@@ -1,0 +1,105 @@
+# University of Reading expertise themes used to match public appointment vacancies.
+# Edit freely: every run re-scores all roles, so changes take effect next run.
+#
+# Scoring per theme:
+#   keyword in title / organisation / department / sectors / skills  -> headline weight
+#   keyword only in the advert text (about + person spec)             -> body weight per hit (max 3 hits)
+#   named organisation appears in title / organisation / about        -> organisation weight
+# A theme matches when its score reaches the threshold (global or per theme).
+#
+# Keywords are whole-word, case-insensitive. Prefer specific phrases over generic
+# words like "science" or "education", which appear in many adverts.
+# "contacts" is who the digest suggests forwarding the role to (placeholders below).
+
+threshold: 4
+weights:
+  headline: 3
+  body: 1
+  organisation: 5
+
+themes:
+  - name: Weather, climate and atmospheric science
+    contacts: [Head of Meteorology, NCAS Reading]
+    keywords: [weather, climate, climate change, meteorology, meteorological, net zero,
+               adaptation, flood risk, flooding, drought, extreme heat, hydrology,
+               atmospheric, air quality, space weather, earth observation, decarbonisation]
+    organisations: [Met Office, Climate Change Committee, Committee on Climate Change,
+                    Environment Agency, Natural Environment Research Council, NERC,
+                    UK Space Agency, Flood Re]
+
+  - name: Environment, ecology and land
+    contacts: [School of Biological Sciences, Centre for Agri-Environmental Research]
+    keywords: [environment, environmental, biodiversity, ecology, ecosystem, conservation,
+               nature recovery, land use, soil, water quality, forestry, marine, pollination]
+    organisations: [Natural England, Joint Nature Conservation Committee, JNCC,
+                    Forestry Commission, Royal Botanic Gardens, Kew, Ofwat,
+                    Consumer Council for Water, Office for Environmental Protection]
+
+  - name: Agriculture, food and nutrition
+    contacts: [School of Agriculture, Policy and Development, Food and Nutritional Sciences]
+    keywords: [agriculture, agricultural, farming, food security, food safety, nutrition,
+               diet, crop, crops, livestock, animal health, animal welfare, rural, horticulture]
+    organisations: [Food Standards Agency, Agriculture and Horticulture Development Board,
+                    AHDB, Veterinary Medicines Directorate, Animal and Plant Health Agency,
+                    Scientific Advisory Committee on Nutrition, Advisory Committee on Pesticides,
+                    Defra]
+
+  - name: Built environment, construction and real estate
+    contacts: [Henley Business School (Real Estate and Planning), School of the Built Environment]
+    keywords: [built environment, construction, housing, real estate, property, planning,
+               infrastructure, architecture, building safety, energy efficiency, retrofit, valuation]
+    organisations: [Homes England, Building Safety Regulator, National Infrastructure Commission,
+                    Valuation Office Agency, Planning Inspectorate, Infrastructure and Projects Authority]
+
+  - name: Business, finance and governance
+    contacts: [Henley Business School]
+    keywords: [finance, financial services, economics, economist, investment, pensions,
+               audit and risk, corporate governance, leadership, accounting, actuarial, banking]
+    threshold: 6   # generic board skills appear in most adverts, so ask for more evidence
+    organisations: [Financial Conduct Authority, Bank of England, Competition and Markets Authority,
+                    Low Pay Commission, British Business Bank, Office for Budget Responsibility]
+
+  - name: Law and justice
+    contacts: [School of Law]
+    keywords: [law, legal, judicial, human rights, regulation of, tribunal, legal services]
+    organisations: [Law Commission, Legal Services Board, Sentencing Council, Judicial Appointments Commission,
+                    Criminal Cases Review Commission]
+
+  - name: Education and skills
+    contacts: [Institute of Education]
+    keywords: [schools, teacher, teachers, teaching, curriculum, early years, further education,
+               higher education, skills, apprenticeships, special educational needs, SEND, assessment]
+    organisations: [Ofqual, Ofsted, Office for Students, School Teachers' Review Body,
+                    Skills England, Education and Skills Funding Agency, Standards and Testing Agency]
+
+  - name: Psychology, language and health sciences
+    contacts: [School of Psychology and Clinical Language Sciences, School of Pharmacy]
+    keywords: [psychology, mental health, language, speech and language, dementia, autism,
+               pharmacy, pharmaceutical, medicines, clinical trials, public health, nutrition science]
+    organisations: [Medicines and Healthcare products Regulatory Agency, MHRA, Commission on Human Medicines,
+                    National Institute for Health and Care Excellence, NICE, UK Health Security Agency]
+
+  - name: Heritage, museums, archives and the arts
+    contacts: [Museum of English Rural Life, Special Collections, School of Arts and Communication Design]
+    keywords: [heritage, museum, museums, archives, archaeology, collections, libraries, cultural,
+               arts, history, typography, publishing, film, theatre, literature]
+    organisations: [Historic England, National Archives, British Library, Arts Council England,
+                    British Museum, Science Museum Group, Natural History Museum, National Heritage Memorial Fund,
+                    Reviewing Committee on the Export of Works of Art, Acceptance in Lieu Panel]
+
+  - name: Mathematics, statistics, computing and AI
+    contacts: [Department of Mathematics and Statistics, Department of Computer Science]
+    keywords: [statistics, statistical, data science, data, artificial intelligence, AI, machine learning,
+               cyber security, cyber, digital, mathematics, modelling, computing, algorithm]
+    threshold: 6   # "data" and "digital" are common; require several hits
+    organisations: [UK Statistics Authority, Office for National Statistics, Ofcom,
+                    Information Commission, Information Commissioner, AI Security Institute,
+                    Centre for Data Ethics and Innovation]
+
+  - name: Research and innovation (sector-wide)
+    contacts: [PVC Research and Innovation]
+    keywords: [research, research and innovation, science advisory, scientific advisory,
+               science and technology, innovation, universities, academic]
+    threshold: 6
+    organisations: [UK Research and Innovation, UKRI, Government Office for Science, Council for Science and Technology,
+                    Advanced Research and Invention Agency, ARIA, Innovate UK, Research England]
