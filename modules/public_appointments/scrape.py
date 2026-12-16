@@ -3,11 +3,11 @@
 Public appointments watch for the University of Reading.
 
 Scrapes open vacancies from https://apply-for-public-appointment.service.gov.uk/roles,
-scores each against the expertise themes in expertise.yml, and writes:
+scores each against the expertise themes in modules/expertise.yml, and writes:
 
   data/public_appointments/roles.json   - every open role seen, parsed fields + matches (state; the site reads this)
   data/public_appointments/digest.md    - new matches + all open matches, grouped by theme
-  data/public_appointments/new_matches.md - only the new matches (GitHub issue body; git-ignored)
+  data/public_appointments/new_matches.md - new matches only, for the weekly issue (git-ignored; absent if none)
 
 Run from the repo root:  python -m modules.public_appointments.scrape
 
@@ -25,8 +25,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
-import yaml
 from bs4 import BeautifulSoup, NavigableString
+
+from modules.common import (UA, drop_old_closed, load_expertise, render, score,
+                            write_new_matches)
+from modules.common import stamp as common_stamp
 
 BASE = "https://apply-for-public-appointment.service.gov.uk"
 LIST_URL = BASE + "/roles"
@@ -37,11 +40,6 @@ STATE = OUT / "roles.json"
 DELAY = float(os.environ.get("SCRAPE_DELAY", "3"))  # seconds between requests
 MAX_PAGES = 30
 
-UA = os.environ.get(
-    "SCRAPE_USER_AGENT",
-    "UoR-PublicAppointmentsWatch/0.1 (University of Reading; "
-    "contact: a.j.charlton-perez@reading.ac.uk)",
-)
 
 session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept-Language": "en-GB"})
@@ -148,50 +146,15 @@ def deadline_iso(text: str | None) -> str | None:
 
 
 # ---------------------------------------------------------------- matching
-def load_expertise() -> dict:
-    with open(MODULE / "expertise.yml") as f:
-        return yaml.safe_load(f)
-
-
-def compile_terms(terms: list[str]) -> list[tuple[str, re.Pattern]]:
-    return [(t, re.compile(r"\b" + re.escape(t) + r"\b", re.I)) for t in terms]
-
-
 def score_role(role: dict, cfg: dict) -> list[dict]:
-    """Return matching themes, best first. Headline hits count more than body hits."""
-    w = cfg.get("weights", {})
-    w_head, w_body, w_org = w.get("headline", 3), w.get("body", 1), w.get("organisation", 5)
+    """Themes a role matches, best first (see modules/common.py for the scoring)."""
     headline = " ".join(
         str(role.get(k) or "")
         for k in ("title", "organisation", "sponsor_department", "sectors", "skills")
     )
     body = " ".join(str(role.get(k) or "") for k in ("about", "person_spec"))
     org_text = " ".join(str(role.get(k) or "") for k in ("title", "organisation", "about"))
-
-    hits = []
-    for theme in cfg["themes"]:
-        score, matched = 0, set()
-        for term, rx in compile_terms(theme.get("keywords", [])):
-            if rx.search(headline):
-                score += w_head
-                matched.add(term)
-            elif rx.search(body):
-                score += w_body * min(len(rx.findall(body)), 3)
-                matched.add(term)
-        for term, rx in compile_terms(theme.get("organisations", [])):
-            if rx.search(org_text):
-                score += w_org
-                matched.add(term)
-        if score >= theme.get("threshold", cfg.get("threshold", 4)):
-            hits.append(
-                {
-                    "theme": theme["name"],
-                    "score": score,
-                    "matched": sorted(matched),
-                    "contacts": theme.get("contacts", []),
-                }
-            )
-    return sorted(hits, key=lambda h: -h["score"])
+    return score(headline, body, org_text, cfg)
 
 
 # ---------------------------------------------------------------- output
@@ -209,24 +172,6 @@ def role_line(r: dict, hit: dict) -> str:
         bits.append(f"Time: {r['time_commitment']}")
     bits.append(f"_Matched: {', '.join(hit['matched'])} (score {hit['score']})_")
     return "- " + "  \n  ".join(bits)
-
-
-def render(roles: list[dict], title: str, cfg: dict) -> str:
-    by_theme: dict[str, list] = {}
-    for r in roles:
-        for hit in r["matches"][:2]:  # list a role under its top two themes at most
-            by_theme.setdefault(hit["theme"], []).append((r, hit))
-    if not by_theme:
-        return f"## {title}\n\nNo matching roles.\n"
-    out = [f"## {title}\n"]
-    contacts = {t["name"]: t.get("contacts", []) for t in cfg["themes"]}
-    for theme in sorted(by_theme):
-        who = ", ".join(contacts.get(theme) or [])
-        out.append(f"### {theme}" + (f"\nForward to: {who}" if who else "") + "\n")
-        for r, hit in sorted(by_theme[theme], key=lambda x: -x[1]["score"]):
-            out.append(role_line(r, hit))
-        out.append("")
-    return "\n".join(out)
 
 
 def main() -> int:
@@ -260,11 +205,7 @@ def main() -> int:
             r["open"] = False  # listed but past deadline
         r["matches"] = score_role(r, cfg)  # re-score every run, so editing expertise.yml takes effect
 
-    # drop closed roles after 90 days to keep the state file small
-    cutoff = datetime.now(timezone.utc).date().toordinal() - 90
-    for rid in [k for k, r in known.items()
-                if not r["open"] and datetime.fromisoformat(r["first_seen"]).toordinal() < cutoff]:
-        del known[rid]
+    drop_old_closed(known)
 
     state["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -272,18 +213,17 @@ def main() -> int:
 
     new_matches = [known[i] for i in new_ids if known[i]["matches"]]
     open_matches = [r for r in known.values() if r["open"] and r["matches"]]
-    stamp = datetime.now(timezone.utc).strftime("%d %B %Y")
+    stamp = common_stamp()
 
-    (OUT / "new_matches.md").write_text(
-        render(new_matches, f"New roles matching Reading expertise ({stamp})", cfg)
-        + f"\n\n{len(new_ids)} new roles this run, {len(new_matches)} matched. "
-          "Full list of open matches in data/public_appointments/digest.md.\n"
-    )
+    write_new_matches(OUT, new_matches and (
+        render(new_matches, "Public appointments", cfg, role_line)
+        + f"\n{len(new_ids)} new roles this run, {len(new_matches)} matched. "
+          "All open matches: data/public_appointments/digest.md.\n"))
     (OUT / "digest.md").write_text(
         f"# Public appointments: Reading expertise watch\n\nUpdated {stamp}. "
         f"{len(listing)} open roles, {len(open_matches)} match a Reading theme.\n\n"
-        + render(new_matches, "New this week", cfg) + "\n"
-        + render(open_matches, "All open matches", cfg)
+        + render(new_matches, "New this week", cfg, role_line) + "\n"
+        + render(open_matches, "All open matches", cfg, role_line)
     )
     # tell the workflow whether to open an issue
     if gh_out := os.environ.get("GITHUB_OUTPUT"):

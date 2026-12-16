@@ -37,6 +37,9 @@
   .new { font-size:11px; font-weight:700; color:#fff; background:var(--accent); padding:1px 5px; border-radius:3px; margin-left:6px; }
   .contacts { font-size:13px; color:var(--muted); margin:16px 0 0; }
   .empty { color:var(--muted); padding:24px 0; }
+  .summary { font-size:13px; margin-top:3px; max-width:62ch; }
+  .respond { font-size:12px; font-weight:400 !important; }
+  .source { color:var(--muted); font-size:13px; margin:14px 0 0; }
   footer { max-width:1200px; margin:0 auto; padding:0 32px 32px; color:var(--muted); font-size:12px; }
 </style>
 </head>
@@ -60,10 +63,40 @@
     </table>
     <div class="contacts" id="pa-contacts"></div>
   </section>
+  <section data-panel="select_committees" hidden>
+    <div class="kpis" id="sc-kpis"></div>
+    <div class="controls">
+      <select id="sc-theme"><option value="">All Reading themes</option></select>
+      <input type="search" id="sc-q" placeholder="Search inquiry, committee, scope…">
+      <label class="chk"><input type="checkbox" id="sc-all"> Show inquiries with no match</label>
+    </div>
+    <table>
+      <thead><tr><th>Inquiry</th><th>Reading themes</th><th>Evidence deadline</th></tr></thead>
+      <tbody id="sc-rows"></tbody>
+    </table>
+    <div class="contacts" id="sc-contacts"></div>
+    <p class="source">Inquiries accepting written evidence, from the <a href="https://committees-api.parliament.uk">UK Parliament Committees API</a> (Commons, Lords and joint committees). Each link goes to the inquiry page, where the call for evidence and submission form are.</p>
+  </section>
+  <section data-panel="gov_consultations" hidden>
+    <div class="kpis" id="gc-kpis"></div>
+    <div class="controls">
+      <select id="gc-theme"><option value="">All Reading themes</option></select>
+      <input type="search" id="gc-q" placeholder="Search title, department, summary…">
+      <label class="chk"><input type="checkbox" id="gc-all"> Show consultations with no match</label>
+    </div>
+    <table>
+      <thead><tr><th>Consultation</th><th>Reading themes</th><th>Closes</th></tr></thead>
+      <tbody id="gc-rows"></tbody>
+    </table>
+    <div class="contacts" id="gc-contacts"></div>
+    <p class="source">Open consultations published on <a href="https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations">GOV.UK</a>, from the GOV.UK Search and Content APIs. Devolved governments and some regulators consult on their own sites and are not included.</p>
+  </section>
 </main>
 <footer>
+  Every tab is matched to University of Reading expertise by keyword (themes in <code>modules/expertise.yml</code>).
+  Matches are a prompt to look, not an assessment of fit.<br>
   Public appointments: open roles from <a href="https://apply-for-public-appointment.service.gov.uk/roles">Apply for a public appointment</a>
-  (Cabinet Office), matched to University of Reading expertise by keyword. Matches are a prompt to look, not an assessment of fit.
+  (Cabinet Office).
 </footer>
 
 <script>
@@ -103,7 +136,7 @@ try { const t = localStorage.getItem("pid-tab"); if (D.panels.some(p => p.id ===
     kpi(matched.filter(r => r.deadline_iso && r.deadline_iso <= in14).length, "matches closing in 14 days");
 
   const sel = $("#pa-theme");
-  P.themes.forEach(t => {
+  D.themes.forEach(t => {
     const n = roles.filter(r => r.matches.some(m => m.theme === t.name)).length;
     sel.insertAdjacentHTML("beforeend", `<option value="${esc(t.name)}">${esc(t.name)} (${n})</option>`);
   });
@@ -126,13 +159,60 @@ try { const t = localStorage.getItem("pid-tab"); if (D.panels.some(p => p.id ===
         <td class="${soon ? "soon" : ""}">${esc(fmt(r.deadline_iso) || r.deadline)}</td>
         <td><div>${esc(r.time_commitment)}</div><div class="meta">${esc(r.remuneration)}</div></td></tr>`;
     }).join("") : `<tr><td colspan="4" class="empty">No roles match these filters.</td></tr>`;
-    const t = P.themes.find(t => t.name === theme);
+    const t = D.themes.find(t => t.name === theme);
     $("#pa-contacts").textContent = t && t.contacts.length ? "Forward to: " + t.contacts.join(", ") : "";
   }
   [sel, $("#pa-q"), $("#pa-all")].forEach(el => el.addEventListener("input", render));
   render();
   if (!roles.length) $("#pa-rows").innerHTML = `<tr><td colspan="4" class="empty">No data yet: run the scraper first.</td></tr>`;
 })();
+
+// ---------------------------------------------------------------- shared list panel (committees, consultations)
+function listPanel(pid, p, noun) {
+  const P = D.data[pid], items = P.items;
+  const in14 = new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10);
+  const weekAgo = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const matched = items.filter(it => it.matches.length);
+  const kpi = (n, t) => `<div class="kpi"><b>${n}</b><span>${t}</span></div>`;
+  $(`#${p}-kpis`).innerHTML =
+    kpi(items.length, `open ${noun}`) +
+    kpi(matched.length, "match a Reading theme") +
+    kpi(matched.filter(it => (it.first_seen || "") >= weekAgo).length, "new matches this week") +
+    kpi(matched.filter(it => it.deadline_iso && it.deadline_iso <= in14).length, "matches closing in 14 days");
+
+  const sel = $(`#${p}-theme`);
+  D.themes.forEach(t => {
+    const n = items.filter(it => it.matches.some(m => m.theme === t.name)).length;
+    sel.insertAdjacentHTML("beforeend", `<option value="${esc(t.name)}">${esc(t.name)} (${n})</option>`);
+  });
+
+  function render() {
+    const theme = sel.value, q = $(`#${p}-q`).value.trim().toLowerCase(), all = $(`#${p}-all`).checked;
+    const rows = items.filter(it =>
+      (all || it.matches.length) &&
+      (!theme || it.matches.some(m => m.theme === theme)) &&
+      (!q || [it.title, it.meta, it.summary].join(" ").toLowerCase().includes(q)));
+    $(`#${p}-rows`).innerHTML = rows.length ? rows.map(it => {
+      const soon = it.deadline_iso && it.deadline_iso <= in14;
+      const isNew = (it.first_seen || "") >= weekAgo;
+      const tags = it.matches.map((m, i) =>
+        `<span class="tag${i === 0 ? " top" : ""}" title="Matched: ${esc(m.matched.join(", "))} (score ${m.score})">${esc(m.theme)}</span>`).join("");
+      const respond = it.respond_url ? ` <a class="respond" href="${esc(it.respond_url)}" target="_blank" rel="noopener">respond here ↗</a>` : "";
+      return `<tr>
+        <td><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>${isNew ? '<span class="new">NEW</span>' : ""}
+          <div class="meta">${esc(it.meta)}${respond}</div>
+          ${it.summary ? `<div class="summary">${esc(it.summary)}</div>` : ""}</td>
+        <td>${tags || '<span class="meta">–</span>'}</td>
+        <td class="${soon ? "soon" : ""}">${esc(fmt(it.deadline_iso)) || '<span class="meta">not set</span>'}</td></tr>`;
+    }).join("") : `<tr><td colspan="3" class="empty">${items.length ? `No ${noun} match these filters.` : "No data yet: run the module first."}</td></tr>`;
+    const t = D.themes.find(t => t.name === theme);
+    $(`#${p}-contacts`).textContent = t && t.contacts.length ? "Forward to: " + t.contacts.join(", ") : "";
+  }
+  [sel, $(`#${p}-q`), $(`#${p}-all`)].forEach(el => el.addEventListener("input", render));
+  render();
+}
+listPanel("select_committees", "sc", "inquiries");
+listPanel("gov_consultations", "gc", "consultations");
 
 show(start);
 </script>

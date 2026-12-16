@@ -1,4 +1,5 @@
-# University of Reading expertise themes used to match public appointment vacancies.
+# University of Reading expertise themes, shared by every tab of the dashboard
+# (public appointments, select committee calls for evidence, government consultations).
 # Edit freely: every run re-scores all roles, so changes take effect next run.
 #
 # Scoring per theme:
@@ -9,7 +10,9 @@
 #
 # Keywords are whole-word, case-insensitive. Prefer specific phrases over generic
 # words like "science" or "education", which appear in many adverts.
-# "contacts" is who the digest suggests forwarding the role to (placeholders below).
+#   named committee (select committees tab)                          -> organisation weight
+# "committees" lists Parliament committees whose inquiries usually belong to the theme.
+# "contacts" is who the digest suggests forwarding the item to (placeholders below).
 
 threshold: 4
 weights:
@@ -22,10 +25,12 @@ themes:
     contacts: [Head of Meteorology, NCAS Reading]
     keywords: [weather, climate, climate change, meteorology, meteorological, net zero,
                adaptation, flood risk, flooding, drought, extreme heat, hydrology,
-               atmospheric, air quality, space weather, earth observation, decarbonisation]
+               atmospheric, air quality, space weather, earth observation, decarbonisation,
+               emissions, greenhouse gas, carbon budget]
     organisations: [Met Office, Climate Change Committee, Committee on Climate Change,
                     Environment Agency, Natural Environment Research Council, NERC,
                     UK Space Agency, Flood Re]
+    committees: [Energy Security and Net Zero Committee, Environmental Audit Committee]
 
   - name: Environment, ecology and land
     contacts: [School of Biological Sciences, Centre for Agri-Environmental Research]
@@ -34,6 +39,7 @@ themes:
     organisations: [Natural England, Joint Nature Conservation Committee, JNCC,
                     Forestry Commission, Royal Botanic Gardens, Kew, Ofwat,
                     Consumer Council for Water, Office for Environmental Protection]
+    committees: [Environmental Audit Committee, "Environment, Food and Rural Affairs Committee"]
 
   - name: Agriculture, food and nutrition
     contacts: [School of Agriculture, Policy and Development, Food and Nutritional Sciences]
@@ -43,6 +49,7 @@ themes:
                     AHDB, Veterinary Medicines Directorate, Animal and Plant Health Agency,
                     Scientific Advisory Committee on Nutrition, Advisory Committee on Pesticides,
                     Defra]
+    committees: ["Environment, Food and Rural Affairs Committee"]
 
   - name: Built environment, construction and real estate
     contacts: [Henley Business School (Real Estate and Planning), School of the Built Environment]
@@ -50,6 +57,7 @@ themes:
                infrastructure, architecture, building safety, energy efficiency, retrofit, valuation]
     organisations: [Homes England, Building Safety Regulator, National Infrastructure Commission,
                     Valuation Office Agency, Planning Inspectorate, Infrastructure and Projects Authority]
+    committees: ["Housing, Communities and Local Government Committee"]
 
   - name: Business, finance and governance
     contacts: [Henley Business School]
@@ -58,19 +66,23 @@ themes:
     threshold: 6   # generic board skills appear in most adverts, so ask for more evidence
     organisations: [Financial Conduct Authority, Bank of England, Competition and Markets Authority,
                     Low Pay Commission, British Business Bank, Office for Budget Responsibility]
+    committees: [Treasury Committee, Business and Trade Committee, Economic Affairs Committee]
 
   - name: Law and justice
     contacts: [School of Law]
     keywords: [law, legal, judicial, human rights, regulation of, tribunal, legal services]
     organisations: [Law Commission, Legal Services Board, Sentencing Council, Judicial Appointments Commission,
                     Criminal Cases Review Commission]
+    committees: [Justice Committee, Constitution Committee]
 
   - name: Education and skills
     contacts: [Institute of Education]
     keywords: [schools, teacher, teachers, teaching, curriculum, early years, further education,
-               higher education, skills, apprenticeships, special educational needs, SEND, assessment]
-    organisations: [Ofqual, Ofsted, Office for Students, School Teachers' Review Body,
+               higher education, skills, apprenticeships, special educational needs, SEND, assessment,
+               qualifications, post-16, GCSE, GCSEs, A level, A levels, V Levels]
+    organisations: [Department for Education, Ofqual, Ofsted, Office for Students, School Teachers' Review Body,
                     Skills England, Education and Skills Funding Agency, Standards and Testing Agency]
+    committees: [Education Committee]
 
   - name: Psychology, language and health sciences
     contacts: [School of Psychology and Clinical Language Sciences, School of Pharmacy]
@@ -78,6 +90,7 @@ themes:
                pharmacy, pharmaceutical, medicines, clinical trials, public health, nutrition science]
     organisations: [Medicines and Healthcare products Regulatory Agency, MHRA, Commission on Human Medicines,
                     National Institute for Health and Care Excellence, NICE, UK Health Security Agency]
+    committees: [Health and Social Care Committee]
 
   - name: Heritage, museums, archives and the arts
     contacts: [Museum of English Rural Life, Special Collections, School of Arts and Communication Design]
@@ -86,6 +99,7 @@ themes:
     organisations: [Historic England, National Archives, British Library, Arts Council England,
                     British Museum, Science Museum Group, Natural History Museum, National Heritage Memorial Fund,
                     Reviewing Committee on the Export of Works of Art, Acceptance in Lieu Panel]
+    committees: ["Culture, Media and Sport Committee", "Digital, Culture, Media and Sport Committee"]
 
   - name: Mathematics, statistics, computing and AI
     contacts: [Department of Mathematics and Statistics, Department of Computer Science]
@@ -103,3 +117,5 @@ themes:
     threshold: 6
     organisations: [UK Research and Innovation, UKRI, Government Office for Science, Council for Science and Technology,
                     Advanced Research and Invention Agency, ARIA, Innovate UK, Research England]
+    committees: ["Science, Innovation and Technology Committee", Science and Technology Committee,
+                 "Business, Innovation, Science and Trade Committee"]

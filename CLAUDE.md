@@ -7,14 +7,17 @@ More modules will be added. Keep each one self-contained so a broken source neve
 
 ## Layout
 
-- `modules/<name>/`: one folder per data source (code + config). Run as `python -m modules.<name>.scrape`.
+- `modules/<name>/`: one folder per data source. Run as `python -m modules.<name>.scrape` (or `.fetch` for API modules).
+- `modules/common.py`: shared session/User-Agent, keyword scoring, digest rendering, `new_matches.md` handling.
+- `modules/expertise.yml`: the Reading themes every module scores against (keywords, organisations, committees, contacts).
+- `modules/weekly_issue.py`: joins each module's `data/<name>/new_matches.md` into one weekly issue body.
 - `data/<name>/`: that module's committed state and outputs (the page reads from here).
 - `site/build.py`: gathers each panel's data (`PANELS` registry), inlines it as JSON into
   `site/template.html`, writes `public/index.html`. One file, no build step, no external requests.
 - `site/template.html`: tabs + one `<section data-panel="<id>">` and one render IIFE per panel.
 - `tests/`: offline tests with mocked HTML. Run before committing scraper changes.
-- `.github/workflows/update.yml`: Mondays 06:47 UTC: run modules → commit `data/` → open issues
-  → build → deploy Pages. Also runs on demand, and rebuilds the page (without scraping) when
+- `.github/workflows/update.yml`: Mondays 06:47 UTC: run modules → commit `data/` → open one issue
+  for the week's new matches → build → deploy Pages. Also runs on demand, and rebuilds the page (without scraping) when
   `site/` or a module's `.yml` changes on main.
 - `public/` is build output (git-ignored).
 
@@ -23,14 +26,16 @@ More modules will be added. Keep each one self-contained so a broken source neve
 ```bash
 pip install -r requirements.txt
 python -m modules.public_appointments.scrape        # live scrape (~30 requests first run, 3 s apart)
-SCRAPE_DELAY=0 python tests/test_public_appointments.py   # offline test
+python -m modules.select_committees.fetch           # Parliament API (~60 requests first run)
+python -m modules.gov_consultations.fetch           # GOV.UK API (~100 requests first run)
+for t in tests/test_*.py; do SCRAPE_DELAY=0 python $t; done   # offline tests
 python site/build.py && python -m http.server -d public 8000   # build + preview
 ```
 
 ## Module: public_appointments
 
 Open vacancies from https://apply-for-public-appointment.service.gov.uk/roles (Cabinet Office),
-scored against Reading expertise themes in `modules/public_appointments/expertise.yml`.
+scored against Reading expertise themes in `modules/expertise.yml`.
 
 - Listing: `/roles?page=N&status=open&sort=openingAt:desc`, 10 per page,
   items are `li.app-search__results-list-item` with a GOV.UK summary list (dt/dd).
@@ -40,7 +45,35 @@ scored against Reading expertise themes in `modules/public_appointments/expertis
 - Matching is plain keyword scoring (headline 3, body 1 per hit up to 3, named organisation 5;
   threshold 4, higher for generic themes). Every run re-scores everything, so editing the YAML is enough.
 - State: `data/public_appointments/roles.json`. Closed roles drop out after 90 days.
-- New matches open a GitHub issue labelled `appointments` (watchers get email).
+- New matches go in the weekly issue (label `weekly-matches`; watchers get email).
+
+## Module: select_committees
+
+Inquiries accepting written evidence, from the UK Parliament Committees API (no key needed).
+
+- List: `GET /api/CommitteeBusiness?CurrentlyAcceptingEvidence=true&ShowOnWebsiteOnly=true`
+  (Take/Skip paging). Deadline is the WrittenEvidence item in `openSubmissionPeriods[].endDate`;
+  some inquiries have none.
+- The list has no committee or scope, so each new item gets `GET /api/CommitteeBusiness/{id}`
+  (scope HTML) and `GET /api/Committees?CommitteeBusinessId={id}` (committee name, house).
+- Links go to `https://committees.parliament.uk/work/{id}/`. That website blocks scripted
+  requests (403), so use only the API.
+- Themes list relevant committees under `committees:`; a named committee scores like an organisation.
+- State: `data/select_committees/calls.json`.
+
+## Module: gov_consultations
+
+Open consultations on GOV.UK.
+
+- List: `GET https://www.gov.uk/api/search.json?filter_content_store_document_type=open_consultation`
+  with `fields=title,link,description,organisations,start_date,end_date` (count/start paging).
+- Each new one gets `GET https://www.gov.uk/api/content<link>` once, for the body text
+  (`details.body`), `details.closing_date` (trusted over the search index) and
+  `details.held_on_another_website_url` (shown as "respond here").
+- Only GOV.UK publishers: devolved governments and some regulators consult elsewhere.
+- Organisation matching uses publisher names, so every Environment Agency permit consultation
+  scores for the weather theme, and every DfE one for education. Tune in `expertise.yml`.
+- State: `data/gov_consultations/consultations.json`.
 
 ## Rules that matter
 
@@ -65,11 +98,11 @@ scored against Reading expertise themes in `modules/public_appointments/expertis
 1. `modules/<name>/` with a script that writes `data/<name>/...` (JSON the page can read).
 2. A loader in `site/build.py`, registered in `PANELS`.
 3. A `<section data-panel="<name>">` and a render function in `site/template.html`.
-4. A step in `update.yml` (with `continue-on-error: true`) and an offline test in `tests/`.
+4. A step in `update.yml` (with `continue-on-error: true`), the module name in
+   `modules/weekly_issue.py`, and an offline test in `tests/`.
+5. Score with `modules.common.score` and write new matches with `write_new_matches`.
 
-Ideas: select committee inquiries and calls for evidence (Parliament has a proper API:
-committees-api.parliament.uk), GOV.UK consultations (GOV.UK Content and Search APIs),
-UKRI funding opportunities, DfE and DESNZ announcements relevant to Reading's work, and
+Ideas: UKRI funding opportunities, DfE and DESNZ announcements relevant to Reading's work, and
 REF/OfS policy updates.
 
 ## Deploying

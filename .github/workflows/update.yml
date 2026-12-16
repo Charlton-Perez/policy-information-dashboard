@@ -10,7 +10,7 @@ on:
 
 permissions:
   contents: write    # commit refreshed data
-  issues: write      # issue for new public appointment matches
+  issues: write      # weekly issue listing new matches
   pages: write       # deploy to GitHub Pages
   id-token: write
 
@@ -22,8 +22,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    outputs:
-      new_matches: ${{ steps.pa.outputs.new_matches }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,6 +37,16 @@ jobs:
         continue-on-error: true
         run: python -m modules.public_appointments.scrape
 
+      - name: Select committee calls for evidence
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python -m modules.select_committees.fetch
+
+      - name: Government consultations
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python -m modules.gov_consultations.fetch
+
       - name: Commit refreshed data
         if: github.event_name != 'push'
         run: |
@@ -48,16 +56,21 @@ jobs:
           git diff --cached --quiet || git commit -m "Refresh data $(date -u +%F)"
           git push
 
-      - name: Open an issue for new public appointment matches
-        if: steps.pa.outcome == 'success' && steps.pa.outputs.new_matches != '0' && steps.pa.outputs.new_matches != ''
+      - name: Open one issue listing this week's new matches
+        if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh label create appointments --color 5319e7 2>/dev/null || true
-          gh issue create \
-            --title "New public appointments matching Reading expertise – $(date -u +'%d %b %Y')" \
-            --body-file data/public_appointments/new_matches.md \
-            --label appointments
+          python -m modules.weekly_issue > "$RUNNER_TEMP/issue.md"
+          if [ -s "$RUNNER_TEMP/issue.md" ]; then
+            gh label create weekly-matches --color 5319e7 2>/dev/null || true
+            gh issue create \
+              --title "New policy opportunities matching Reading expertise – $(date -u +'%d %b %Y')" \
+              --body-file "$RUNNER_TEMP/issue.md" \
+              --label weekly-matches
+          else
+            echo "No new matches this week"
+          fi
 
       - name: Build page
         run: python site/build.py
