@@ -1,18 +1,29 @@
-# University of Reading expertise themes, shared by every tab of the dashboard
-# (public appointments, select committee calls for evidence, government consultations).
-# Edit freely: every run re-scores all roles, so changes take effect next run.
+# University of Reading expertise themes
+# =====================================
+# Every tab of the Policy Information Dashboard (public appointments, select committee
+# inquiries, government consultations, regulator consultations) is scored against these
+# themes. Edit freely: every run re-scores everything, so changes show at the next run.
 #
-# Scoring per theme:
-#   keyword in title / organisation / department / sectors / skills  -> headline weight
-#   keyword only in the advert text (about + person spec)             -> body weight per hit (max 3 hits)
-#   named organisation appears in title / organisation / about        -> organisation weight
-# A theme matches when its score reaches the threshold (global or per theme).
+# WHAT TO COMPLETE FOR EACH THEME
+#   name           shown on the page and in the weekly issue
+#   contacts       who to forward matches to. Currently placeholders (schools, units, roles).
+#                  Named people are fine if they are happy to be listed: the dashboard is public.
+#   keywords       words or phrases that signal the theme. Whole-word, case-insensitive.
+#                  Prefer specific phrases ("flood risk") to generic words ("risk", "science").
+#   organisations  bodies whose roles or consultations usually belong to the theme
+#                  (e.g. Met Office, Ofqual). Exact names, as they appear in adverts.
+#   committees     Parliament committees whose inquiries usually belong to the theme,
+#                  exact names (e.g. Education Committee). Optional.
+#   threshold      optional: raise it (e.g. 6) for themes whose keywords are common.
 #
-# Keywords are whole-word, case-insensitive. Prefer specific phrases over generic
-# words like "science" or "education", which appear in many adverts.
-#   named committee (select committees tab)                          -> organisation weight
-# "committees" lists Parliament committees whose inquiries usually belong to the theme.
-# "contacts" is who the digest suggests forwarding the item to (placeholders below).
+# HOW SCORING WORKS (per theme, per item)
+#   keyword in a title, organisation, department, sectors or skills  -> 3 points
+#   keyword only in the body text                                     -> 1 point per hit (max 3)
+#   named organisation or committee appears                           -> 5 points
+#   The item matches the theme when its points reach the threshold (default 4).
+#   Matches are a prompt to look, not an assessment of fit.
+#
+# To add a theme, copy the commented example at the end of this file.
 
 threshold: 4
 weights:
@@ -119,3 +130,12 @@ themes:
                     Advanced Research and Invention Agency, ARIA, Innovate UK, Research England]
     committees: ["Science, Innovation and Technology Committee", Science and Technology Committee,
                  "Business, Innovation, Science and Trade Committee"]
+
+  # ---- example: copy, uncomment and complete to add a theme ----
+  # - name: Energy systems
+  #   contacts: [School or unit to forward to]
+  #   keywords: [energy system, electricity networks, heat networks, energy markets,
+  #              renewables, hydrogen, carbon capture, smart meters, demand flexibility]
+  #   organisations: [Ofgem, National Energy System Operator, Great British Energy]
+  #   committees: [Energy Security and Net Zero Committee]
+  #   threshold: 4
