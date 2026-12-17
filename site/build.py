@@ -34,7 +34,7 @@ def load_public_appointments() -> dict:
             "sectors", "skills", "remuneration", "time_commitment", "deadline",
             "deadline_iso", "opening_date", "first_seen", "matches")
     roles = [{k: r.get(k) for k in keep} for r in state["roles"].values() if r.get("open")]
-    for r in roles:  # contacts live in the theme list, not per role
+    for r in roles:
         r["matches"] = [{k: m[k] for k in ("theme", "score", "matched")} for m in r["matches"] or []]
     roles.sort(key=lambda r: r.get("deadline_iso") or "9999")
     return {"updated": state.get("updated"), "roles": roles}
@@ -108,8 +108,7 @@ def main() -> None:
         "built": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "panels": [{"id": pid, "title": title} for pid, (title, _) in PANELS.items()],
         "data": {pid: loader() for pid, (_, loader) in PANELS.items()},
-        "themes": [{"name": t["name"], "contacts": t.get("contacts", [])}
-                   for t in load_expertise()["themes"]],
+        "themes": [{"name": t["name"]} for t in load_expertise()["themes"]],
     }
     html = (REPO / "site" / "template.html").read_text()
     blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")

@@ -9,7 +9,6 @@ modules/expertise.yml and writes:
 
   data/gov_consultations/consultations.json - every open consultation seen (state; the site reads this)
   data/gov_consultations/digest.md          - new matches + all open matches, by theme
-  data/gov_consultations/new_matches.md     - new matches only, for the weekly issue (absent if none)
 
 Run from the repo root:  python -m modules.gov_consultations.fetch
 
@@ -26,7 +25,7 @@ import requests
 
 from modules.common import (DATA, clean, drop_old_closed, get_json, html_to_text,
                             load_expertise, now_iso, render, score, session, stamp,
-                            today, write_new_matches)
+                            today)
 
 GOVUK = "https://www.gov.uk"
 SEARCH = GOVUK + "/api/search.json"
@@ -132,8 +131,6 @@ def main() -> int:
 
     new_matches = [known[i] for i in new_ids if known[i]["matches"]]
     open_matches = [c for c in known.values() if c["open"] and c["matches"]]
-    write_new_matches(OUT, new_matches and render(
-        new_matches, "Government consultations", cfg, consultation_line))
     (OUT / "digest.md").write_text(
         f"# Government consultations: Reading expertise watch\n\nUpdated {stamp()}. "
         f"{len(listing)} open consultations, {len(open_matches)} match a Reading theme.\n\n"

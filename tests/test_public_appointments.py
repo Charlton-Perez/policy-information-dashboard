@@ -1,5 +1,5 @@
 """Offline test for the public appointments module: mocks the site with HTML shaped like the real pages (Dec 2026)."""
-import json, os, shutil, sys, tempfile
+import json, sys, tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -66,7 +66,6 @@ def fake_get(url, **params):
 def main():
     tmp = Path(tempfile.mkdtemp())
     scrape.OUT, scrape.STATE, scrape.get = tmp, tmp / "roles.json", fake_get
-    os.environ.pop("GITHUB_OUTPUT", None)
 
     scrape.main()
     state = json.loads(scrape.STATE.read_text())["roles"]

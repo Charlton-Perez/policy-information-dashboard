@@ -1,6 +1,6 @@
 """
 Shared pieces for the dashboard modules: the Reading expertise themes, keyword scoring,
-a polite HTTP session, and the markdown digest used for the weekly GitHub issue.
+a polite HTTP session, and each module's markdown digest (data/<module>/digest.md).
 
 Every module scores its items against the same themes in modules/expertise.yml, so a
 theme edited there changes the matching on every tab at the next run.
@@ -107,31 +107,20 @@ def score(headline: str, body: str, org_text: str, cfg: dict) -> list[dict]:
 
 # ---------------------------------------------------------------- output
 def render(items: list[dict], title: str, cfg: dict, line: Callable[[dict, dict], str]) -> str:
-    """Markdown list of items grouped under their top two themes, with who to forward to."""
+    """Markdown list of items grouped under their top two themes."""
     by_theme: dict[str, list] = {}
     for it in items:
         for hit in it["matches"][:2]:
             by_theme.setdefault(hit["theme"], []).append((it, hit))
     if not by_theme:
         return f"## {title}\n\nNo matches.\n"
-    contacts = {t["name"]: t.get("contacts", []) for t in cfg["themes"]}
     out = [f"## {title}\n"]
     for theme in sorted(by_theme):
-        who = ", ".join(contacts.get(theme) or [])
-        out.append(f"### {theme}" + (f"\nForward to: {who}" if who else "") + "\n")
+        out.append(f"### {theme}\n")
         for it, hit in sorted(by_theme[theme], key=lambda x: -x[1]["score"]):
             out.append(line(it, hit))
         out.append("")
     return "\n".join(out)
-
-
-def write_new_matches(out: Path, text: str | None) -> None:
-    """data/<module>/new_matches.md feeds the weekly issue; absent means nothing new."""
-    path = out / "new_matches.md"
-    if text:
-        path.write_text(text)
-    elif path.exists():
-        path.unlink()
 
 
 def drop_old_closed(items: dict, days: int = 90) -> None:

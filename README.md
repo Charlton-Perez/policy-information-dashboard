@@ -2,7 +2,7 @@
 
 A weekly dashboard of policy-relevant information for the University of Reading.
 It's built from modules, one tab each, all matched against the same Reading expertise themes
-so the right colleagues can be pointed at them:
+so relevant items are easy to find and pass on:
 
 - **Public appointments**: open roles on
   [Apply for a public appointment](https://apply-for-public-appointment.service.gov.uk/roles).
@@ -16,8 +16,7 @@ Each Monday a GitHub Action:
 
 1. runs each module, which fetches what's open and scores it against `modules/expertise.yml`
 2. commits the refreshed data and each module's `data/<module>/digest.md`
-3. opens one issue listing the week's new matches across all tabs (anyone watching the repo gets an email)
-4. rebuilds the dashboard page and publishes it on GitHub Pages
+3. rebuilds the dashboard page and publishes it on GitHub Pages
 
 ## Run locally
 
@@ -41,6 +40,12 @@ python -m http.server -d public 8000    # then open http://localhost:8000
 ## Tune the matching
 
 Edit `modules/expertise.yml`. You can change keywords, named organisations and committees,
-thresholds, and who each theme is forwarded to. Every run re-scores everything, on every tab.
+and thresholds. Every run re-scores everything, on every tab.
+
+## Export a list
+
+Each tab has an **Export PDF** button. Filter the tab (theme, search), then press it and choose
+"Save as PDF" in the print dialog. The PDF lists what's shown, with working links and each
+item's full web address.
 
 Matching is keyword-based. A match is a prompt to look at a role, not an assessment of fit.

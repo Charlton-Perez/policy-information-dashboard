@@ -9,7 +9,6 @@ committee once, scores it against modules/expertise.yml, and writes:
 
   data/select_committees/calls.json       - every open call seen (state; the site reads this)
   data/select_committees/digest.md        - new matches + all open matches, by theme
-  data/select_committees/new_matches.md   - new matches only, for the weekly issue (absent if none)
 
 Run from the repo root:  python -m modules.select_committees.fetch
 
@@ -25,8 +24,7 @@ import requests
 
 from modules.common import (DATA, clean, drop_old_closed, get_json, html_to_text,
                             load_expertise, now_iso, render, score, session, stamp,
-                            today,
-                            write_new_matches)
+                            today,)
 
 API = "https://committees-api.parliament.uk/api"
 SITE = "https://committees.parliament.uk"
@@ -133,8 +131,6 @@ def main() -> int:
 
     new_matches = [known[i] for i in new_ids if known[i]["matches"]]
     open_matches = [c for c in known.values() if c["open"] and c["matches"]]
-    write_new_matches(OUT, new_matches and render(
-        new_matches, "Select committee calls for evidence", cfg, call_line))
     (OUT / "digest.md").write_text(
         f"# Select committee calls for evidence: Reading expertise watch\n\nUpdated {stamp()}. "
         f"{len(listing)} open calls, {len(open_matches)} match a Reading theme.\n\n"

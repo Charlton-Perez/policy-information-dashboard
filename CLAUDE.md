@@ -8,16 +8,16 @@ More modules will be added. Keep each one self-contained so a broken source neve
 ## Layout
 
 - `modules/<name>/`: one folder per data source. Run as `python -m modules.<name>.scrape` (or `.fetch` for API modules).
-- `modules/common.py`: shared session/User-Agent, keyword scoring, digest rendering, `new_matches.md` handling.
-- `modules/expertise.yml`: the Reading themes every module scores against (keywords, organisations, committees, contacts).
-- `modules/weekly_issue.py`: joins each module's `data/<name>/new_matches.md` into one weekly issue body.
+- `modules/common.py`: shared session/User-Agent, keyword scoring, digest rendering.
+- `modules/expertise.yml`: the Reading themes every module scores against (keywords, organisations, committees).
 - `data/<name>/`: that module's committed state and outputs (the page reads from here).
 - `site/build.py`: gathers each panel's data (`PANELS` registry), inlines it as JSON into
   `site/template.html`, writes `public/index.html`. One file, no build step, no external requests.
 - `site/template.html`: tabs + one `<section data-panel="<id>">` and one render IIFE per panel.
 - `tests/`: offline tests with mocked HTML. Run before committing scraper changes.
-- `.github/workflows/update.yml`: Mondays 06:47 UTC: run modules → commit `data/` → open one issue
-  for the week's new matches → build → deploy Pages. Also runs on demand, and rebuilds the page (without scraping) when
+- `.github/workflows/update.yml`: Mondays 06:47 UTC: run modules → commit `data/` → build → deploy Pages.
+  No issues or emails: passing items on is a manual step (the page's Export PDF button helps).
+  Also runs on demand, and rebuilds the page (without scraping) when
   `site/` or a module's `.yml` changes on main.
 - `public/` is build output (git-ignored).
 
@@ -46,7 +46,7 @@ scored against Reading expertise themes in `modules/expertise.yml`.
 - Matching is plain keyword scoring (headline 3, body 1 per hit up to 3, named organisation 5;
   threshold 4, higher for generic themes). Every run re-scores everything, so editing the YAML is enough.
 - State: `data/public_appointments/roles.json`. Closed roles drop out after 90 days.
-- New matches go in the weekly issue (label `weekly-matches`; watchers get email).
+
 
 ## Module: select_committees
 
@@ -108,20 +108,20 @@ once and parsed generically: `h1`, meta description, a labelled closing date ("C
   update the selectors, and update the fixture in `tests/` to match.
 - No personal data. Adverts name ministers and panel members; don't extract or store names
   beyond what's in the role title.
-- Matches are a prompt to look, not a judgement of fit. Keep that wording on the page.
+- Matches are a prompt to look, not a judgement of fit. Keep that wording on the page and in exports.
+- No contact names in the repo or on the page: it's public.
 - Style: white background, Calibri/system sans, navy accent `#00205b`, thin rules, no cards or
   decoration (Andrew's house style for decks and dashboards).
-- Contacts in `expertise.yml` are placeholders: roles or units, not named individuals, until
-  Andrew supplies names.
 
 ## Adding a module
 
 1. `modules/<name>/` with a script that writes `data/<name>/...` (JSON the page can read).
 2. A loader in `site/build.py`, registered in `PANELS`.
 3. A `<section data-panel="<name>">` and a render function in `site/template.html`.
-4. A step in `update.yml` (with `continue-on-error: true`), the module name in
-   `modules/weekly_issue.py`, and an offline test in `tests/`.
-5. Score with `modules.common.score` and write new matches with `write_new_matches`.
+4. A step in `update.yml` (with `continue-on-error: true`) and an offline test in `tests/`.
+5. Score with `modules.common.score`. The shared `listPanel()` in the template gives a tab the
+   filters, KPIs and Export PDF button for free if the loader returns `items` with
+   `title, url, meta, summary, deadline_iso, first_seen, matches`.
 
 Ideas: UKRI funding opportunities, DfE and DESNZ announcements relevant to Reading's work, and
 REF/OfS policy updates.

@@ -14,7 +14,6 @@ closing dates. So, for each regulator:
 Writes:
   data/regulator_consultations/consultations.json - every page checked (state; the site reads open ones)
   data/regulator_consultations/digest.md          - new matches + all open matches, by theme
-  data/regulator_consultations/new_matches.md     - new matches only, for the weekly issue (absent if none)
 
 Run from the repo root:  python -m modules.regulator_consultations.fetch [--dry-run]
 
@@ -30,13 +29,13 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timedelta
 
 import requests
 from bs4 import BeautifulSoup
 
 from modules.common import (DATA, clean, drop_old_closed, load_expertise, now_iso, render,
-                            score, session, stamp, today, write_new_matches)
+                            score, session, stamp, today)
 
 OUT = DATA / "regulator_consultations"
 STATE = OUT / "consultations.json"
@@ -272,7 +271,6 @@ def main(argv: list[str]) -> int:
     open_items = [c for c in known.values() if c["open"]]
     new_matches = [known[i] for i in new_ids if known[i]["matches"]]
     open_matches = [c for c in open_items if c["matches"]]
-    write_new_matches(OUT, new_matches and render(new_matches, "Regulator consultations", cfg, line))
     (OUT / "digest.md").write_text(
         f"# Regulator consultations: Reading expertise watch\n\nUpdated {stamp()}. "
         f"{len(open_items)} open consultations, {len(open_matches)} match a Reading theme.\n\n"

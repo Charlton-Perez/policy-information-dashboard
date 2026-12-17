@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write    # commit refreshed data
-  issues: write      # weekly issue listing new matches
   pages: write       # deploy to GitHub Pages
   id-token: write
 
@@ -60,22 +59,6 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Refresh data $(date -u +%F)"
           git push
-
-      - name: Open one issue listing this week's new matches
-        if: github.event_name != 'push'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python -m modules.weekly_issue > "$RUNNER_TEMP/issue.md"
-          if [ -s "$RUNNER_TEMP/issue.md" ]; then
-            gh label create weekly-matches --color 5319e7 2>/dev/null || true
-            gh issue create \
-              --title "New policy opportunities matching Reading expertise – $(date -u +'%d %b %Y')" \
-              --body-file "$RUNNER_TEMP/issue.md" \
-              --label weekly-matches
-          else
-            echo "No new matches this week"
-          fi
 
       - name: Build page
         run: python site/build.py

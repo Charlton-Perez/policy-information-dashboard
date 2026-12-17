@@ -1,6 +1,5 @@
 """Offline test for the government consultations module: mocks the GOV.UK Search and Content APIs."""
 import json
-import os
 import sys
 import tempfile
 from pathlib import Path
@@ -44,7 +43,6 @@ def fake_get_json(_session, url, _delay, **params):
 def main():
     tmp = Path(tempfile.mkdtemp())
     fetch.OUT, fetch.STATE, fetch.get_json, fetch.PAGE = tmp, tmp / "c.json", fake_get_json, 2
-    os.environ.pop("GITHUB_OUTPUT", None)
 
     fetch.main()
     state = json.loads(fetch.STATE.read_text())["consultations"]

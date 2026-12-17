@@ -7,7 +7,6 @@ scores each against the expertise themes in modules/expertise.yml, and writes:
 
   data/public_appointments/roles.json   - every open role seen, parsed fields + matches (state; the site reads this)
   data/public_appointments/digest.md    - new matches + all open matches, grouped by theme
-  data/public_appointments/new_matches.md - new matches only, for the weekly issue (git-ignored; absent if none)
 
 Run from the repo root:  python -m modules.public_appointments.scrape
 
@@ -27,8 +26,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup, NavigableString
 
-from modules.common import (UA, drop_old_closed, load_expertise, render, score,
-                            write_new_matches)
+from modules.common import (UA, drop_old_closed, load_expertise, render, score)
 from modules.common import stamp as common_stamp
 
 BASE = "https://apply-for-public-appointment.service.gov.uk"
@@ -215,20 +213,12 @@ def main() -> int:
     open_matches = [r for r in known.values() if r["open"] and r["matches"]]
     stamp = common_stamp()
 
-    write_new_matches(OUT, new_matches and (
-        render(new_matches, "Public appointments", cfg, role_line)
-        + f"\n{len(new_ids)} new roles this run, {len(new_matches)} matched. "
-          "All open matches: data/public_appointments/digest.md.\n"))
     (OUT / "digest.md").write_text(
         f"# Public appointments: Reading expertise watch\n\nUpdated {stamp}. "
         f"{len(listing)} open roles, {len(open_matches)} match a Reading theme.\n\n"
         + render(new_matches, "New this week", cfg, role_line) + "\n"
         + render(open_matches, "All open matches", cfg, role_line)
     )
-    # tell the workflow whether to open an issue
-    if gh_out := os.environ.get("GITHUB_OUTPUT"):
-        with open(gh_out, "a") as f:
-            f.write(f"new_matches={len(new_matches)}\n")
     print(f"{len(new_ids)} new, {len(new_matches)} new matches, "
           f"{len(open_matches)} open matches", file=sys.stderr)
     return 0

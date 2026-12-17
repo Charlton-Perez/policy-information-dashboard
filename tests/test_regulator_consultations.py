@@ -85,12 +85,10 @@ def main():
     pra = st[f"{A}/consultation/pra-cp"]
     assert pra["open"] and pra["deadline_iso"] == flood["deadline_iso"], pra
     assert not st[f"{A}/consultation/tariffs"]["matches"]
-    assert (tmp / "new_matches.md").exists()
 
     calls.clear()
     fetch.main([])  # second run: sitemaps only, no page fetches
     assert all("/consultation/" not in u for u in calls), calls
-    assert not (tmp / "new_matches.md").exists()
     print((tmp / "digest.md").read_text())
     print("ALL OK")
 

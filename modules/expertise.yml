@@ -5,9 +5,7 @@
 # themes. Edit freely: every run re-scores everything, so changes show at the next run.
 #
 # WHAT TO COMPLETE FOR EACH THEME
-#   name           shown on the page and in the weekly issue
-#   contacts       who to forward matches to. Currently placeholders (schools, units, roles).
-#                  Named people are fine if they are happy to be listed: the dashboard is public.
+#   name           shown on the page (theme filter and tags)
 #   keywords       words or phrases that signal the theme. Whole-word, case-insensitive.
 #                  Prefer specific phrases ("flood risk") to generic words ("risk", "science").
 #   organisations  bodies whose roles or consultations usually belong to the theme
@@ -33,7 +31,6 @@ weights:
 
 themes:
   - name: Weather, climate and atmospheric science
-    contacts: [Head of Meteorology, NCAS Reading]
     keywords: [weather, climate, climate change, meteorology, meteorological, net zero,
                adaptation, flood risk, flooding, drought, extreme heat, hydrology,
                atmospheric, air quality, space weather, earth observation, decarbonisation,
@@ -44,7 +41,6 @@ themes:
     committees: [Energy Security and Net Zero Committee, Environmental Audit Committee]
 
   - name: Environment, ecology and land
-    contacts: [School of Biological Sciences, Centre for Agri-Environmental Research]
     keywords: [environment, environmental, biodiversity, ecology, ecosystem, conservation,
                nature recovery, land use, soil, water quality, forestry, marine, pollination]
     organisations: [Natural England, Joint Nature Conservation Committee, JNCC,
@@ -53,7 +49,6 @@ themes:
     committees: [Environmental Audit Committee, "Environment, Food and Rural Affairs Committee"]
 
   - name: Agriculture, food and nutrition
-    contacts: [School of Agriculture, Policy and Development, Food and Nutritional Sciences]
     keywords: [agriculture, agricultural, farming, food security, food safety, nutrition,
                diet, crop, crops, livestock, animal health, animal welfare, rural, horticulture]
     organisations: [Food Standards Agency, Agriculture and Horticulture Development Board,
@@ -63,7 +58,6 @@ themes:
     committees: ["Environment, Food and Rural Affairs Committee"]
 
   - name: Built environment, construction and real estate
-    contacts: [Henley Business School (Real Estate and Planning), School of the Built Environment]
     keywords: [built environment, construction, housing, real estate, property, planning,
                infrastructure, architecture, building safety, energy efficiency, retrofit, valuation]
     organisations: [Homes England, Building Safety Regulator, National Infrastructure Commission,
@@ -71,7 +65,6 @@ themes:
     committees: ["Housing, Communities and Local Government Committee"]
 
   - name: Business, finance and governance
-    contacts: [Henley Business School]
     keywords: [finance, financial services, economics, economist, investment, pensions,
                audit and risk, corporate governance, leadership, accounting, actuarial, banking]
     threshold: 6   # generic board skills appear in most adverts, so ask for more evidence
@@ -80,14 +73,12 @@ themes:
     committees: [Treasury Committee, Business and Trade Committee, Economic Affairs Committee]
 
   - name: Law and justice
-    contacts: [School of Law]
     keywords: [law, legal, judicial, human rights, regulation of, tribunal, legal services]
     organisations: [Law Commission, Legal Services Board, Sentencing Council, Judicial Appointments Commission,
                     Criminal Cases Review Commission]
     committees: [Justice Committee, Constitution Committee]
 
   - name: Education and skills
-    contacts: [Institute of Education]
     keywords: [schools, teacher, teachers, teaching, curriculum, early years, further education,
                higher education, skills, apprenticeships, special educational needs, SEND, assessment,
                qualifications, post-16, GCSE, GCSEs, A level, A levels, V Levels]
@@ -96,7 +87,6 @@ themes:
     committees: [Education Committee]
 
   - name: Psychology, language and health sciences
-    contacts: [School of Psychology and Clinical Language Sciences, School of Pharmacy]
     keywords: [psychology, mental health, language, speech and language, dementia, autism,
                pharmacy, pharmaceutical, medicines, clinical trials, public health, nutrition science]
     organisations: [Medicines and Healthcare products Regulatory Agency, MHRA, Commission on Human Medicines,
@@ -104,7 +94,6 @@ themes:
     committees: [Health and Social Care Committee]
 
   - name: Heritage, museums, archives and the arts
-    contacts: [Museum of English Rural Life, Special Collections, School of Arts and Communication Design]
     keywords: [heritage, museum, museums, archives, archaeology, collections, libraries, cultural,
                arts, history, typography, publishing, film, theatre, literature]
     organisations: [Historic England, National Archives, British Library, Arts Council England,
@@ -113,7 +102,6 @@ themes:
     committees: ["Culture, Media and Sport Committee", "Digital, Culture, Media and Sport Committee"]
 
   - name: Mathematics, statistics, computing and AI
-    contacts: [Department of Mathematics and Statistics, Department of Computer Science]
     keywords: [statistics, statistical, data science, data, artificial intelligence, AI, machine learning,
                cyber security, cyber, digital, mathematics, modelling, computing, algorithm]
     threshold: 6   # "data" and "digital" are common; require several hits
@@ -122,7 +110,6 @@ themes:
                     Centre for Data Ethics and Innovation]
 
   - name: Research and innovation (sector-wide)
-    contacts: [PVC Research and Innovation]
     keywords: [research, research and innovation, science advisory, scientific advisory,
                science and technology, innovation, universities, academic]
     threshold: 6
@@ -133,7 +120,6 @@ themes:
 
   # ---- example: copy, uncomment and complete to add a theme ----
   # - name: Energy systems
-  #   contacts: [School or unit to forward to]
   #   keywords: [energy system, electricity networks, heat networks, energy markets,
   #              renewables, hydrogen, carbon capture, smart meters, demand flexibility]
   #   organisations: [Ofgem, National Energy System Operator, Great British Energy]

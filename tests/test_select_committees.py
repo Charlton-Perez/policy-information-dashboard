@@ -1,6 +1,5 @@
 """Offline test for the select committees module: mocks the Committees API (shapes as of Dec 2026)."""
 import json
-import os
 import sys
 import tempfile
 from pathlib import Path
@@ -43,7 +42,6 @@ def fake_get(path, **params):
 def main():
     tmp = Path(tempfile.mkdtemp())
     fetch.OUT, fetch.STATE, fetch.get, fetch.PAGE = tmp, tmp / "calls.json", fake_get, 3  # 3 → tests paging
-    os.environ.pop("GITHUB_OUTPUT", None)
 
     fetch.main()
     state = json.loads(fetch.STATE.read_text())["calls"]
@@ -54,14 +52,12 @@ def main():
     assert {m["theme"][:11] for m in land["matches"]} >= {"Environment", "Agriculture"}, land["matches"]
     assert not vote["matches"], vote["matches"]
     assert not old["open"], "past deadline should be closed"
-    assert (tmp / "new_matches.md").exists()
 
     n_lists = calls.count("/CommitteeBusiness")
     assert n_lists == 2, f"expected 2 list pages, got {n_lists}"
     calls.clear()
-    fetch.main()  # second run: nothing new, no detail requests, no new_matches file
+    fetch.main()  # second run: nothing new, no detail requests
     assert calls == ["/CommitteeBusiness"] * 2, calls
-    assert not (tmp / "new_matches.md").exists()
     print((tmp / "digest.md").read_text())
     print("ALL OK")
 
