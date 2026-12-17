@@ -83,6 +83,14 @@ def load_regulator_consultations() -> dict:
     for it in d["items"]:
         it["summary"] = short(it["summary"])
         it["meta"] = it.pop("regulator")
+    # last run's status per regulator, so the page can say which couldn't be reached
+    path = DATA / "regulator_consultations" / "consultations.json"
+    sources = json.loads(path.read_text()).get("sources", {}) if path.exists() else {}
+    names = {"ofgem": "Ofgem", "ofcom": "Ofcom", "fca": "Financial Conduct Authority",
+             "boe": "Bank of England"}
+    d["sources"] = [{"name": s.get("name") or names.get(k, k), "ok": s.get("ok", False),
+                     "error": s.get("error"), "last_ok": s.get("last_ok")}
+                    for k, s in sources.items()]
     return d
 
 

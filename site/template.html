@@ -40,6 +40,7 @@
   .summary { font-size:13px; margin-top:3px; max-width:62ch; }
   .respond { font-size:12px; font-weight:400 !important; }
   .source { color:var(--muted); font-size:13px; margin:14px 0 0; }
+  .warn { font-size:14px; border-left:3px solid #a4123f; padding:6px 12px; margin:4px 0 16px; }
   footer { max-width:1200px; margin:0 auto; padding:0 32px 32px; color:var(--muted); font-size:12px; }
 </style>
 </head>
@@ -92,6 +93,7 @@
     <p class="source">Open consultations published on <a href="https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations">GOV.UK</a>, from the GOV.UK Search and Content APIs. Devolved governments and some regulators consult on their own sites and are not included.</p>
   </section>
   <section data-panel="regulator_consultations" hidden>
+    <p class="warn" id="rc-warn" hidden></p>
     <div class="kpis" id="rc-kpis"></div>
     <div class="controls">
       <select id="rc-theme"><option value="">All Reading themes</option></select>
@@ -103,7 +105,7 @@
       <tbody id="rc-rows"></tbody>
     </table>
     <div class="contacts" id="rc-contacts"></div>
-    <p class="source">Consultations from Ofgem, Ofcom, the Financial Conduct Authority and the Bank of England (including the PRA), which publish on their own websites. Found through each site's sitemap and read from the consultation page, so a closing date can occasionally be missed. Ofwat is not included: its website refuses automated requests.</p>
+    <p class="source">Consultations from Ofgem, Ofcom, the Financial Conduct Authority and the Bank of England (including the PRA), which publish on their own websites. Found through each site's sitemap and read from the consultation page, so a closing date can occasionally be missed. Ofwat is not included: its website refuses automated requests.<span id="rc-status"></span></p>
   </section>
 </main>
 <footer>
@@ -228,6 +230,19 @@ function listPanel(pid, p, noun) {
 listPanel("select_committees", "sc", "inquiries");
 listPanel("gov_consultations", "gc", "consultations");
 listPanel("regulator_consultations", "rc", "consultations");
+(function () {  // say which regulators the last run couldn't reach
+  const src = D.data.regulator_consultations.sources || [];
+  if (src.length) $("#rc-status").textContent = " Last run: " + src.map(s => s.name + (s.ok ? " ✓" : " ✗")).join(" · ") + ".";
+  const down = src.filter(s => !s.ok);
+  if (!down.length) return;
+  const w = $("#rc-warn");
+  w.hidden = false;
+  w.innerHTML = "<b>Not updated this week:</b> " + down.map(s =>
+    esc(s.name) + (s.last_ok ? ` (last reached ${esc(fmt(s.last_ok))})` : " (not reached yet)")).join(", ") +
+    ". The website refused the request, so open consultations from " +
+    (down.length > 1 ? "these regulators" : "this regulator") + " may be missing below.";
+  w.title = down.map(s => s.name + ": " + (s.error || "")).join("\n");
+})();
 
 show(start);
 </script>

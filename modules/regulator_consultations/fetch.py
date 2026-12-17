@@ -226,7 +226,9 @@ def main(argv: list[str]) -> int:
             cands = candidates(src, sitemap_urls(src))
         except (requests.RequestException, ET.ParseError) as e:
             print(f"{src.name}: sitemap failed: {e}", file=sys.stderr)
-            state["sources"][src.key] = {"ok": False, "error": str(e)[:200], "checked": now_iso()}
+            prev = state["sources"].get(src.key, {})
+            state["sources"][src.key] = {"name": src.name, "ok": False, "error": str(e)[:200],
+                                         "checked": now_iso(), "last_ok": prev.get("last_ok")}
             continue
         # new pages, plus pages where we found neither a date nor a status (re-read each week,
         # so a parser fix or an edited page is picked up)
@@ -251,8 +253,8 @@ def main(argv: list[str]) -> int:
                         "lastmod": mod, "first_seen": seen_before or today(), **page}
             if is_open(known[u]) and not seen_before:
                 new_ids.append(u)
-        state["sources"][src.key] = {"ok": True, "candidates": len(cands), "fetched": fetched,
-                                     "checked": now_iso()}
+        state["sources"][src.key] = {"name": src.name, "ok": True, "candidates": len(cands),
+                                     "fetched": fetched, "checked": now_iso(), "last_ok": now_iso()}
 
     if dry:
         return 0
