@@ -77,11 +77,21 @@ def load_gov_consultations() -> dict:
     return d
 
 
+def load_regulator_consultations() -> dict:
+    d = _open_items(DATA / "regulator_consultations" / "consultations.json", "consultations",
+                    ("id", "title", "url", "summary", "regulator", "deadline_iso", "first_seen"))
+    for it in d["items"]:
+        it["summary"] = short(it["summary"])
+        it["meta"] = it.pop("regulator")
+    return d
+
+
 # id -> (title, loader). Order here is the order of the tabs.
 PANELS = {
     "public_appointments": ("Public appointments", load_public_appointments),
     "select_committees": ("Select committee inquiries", load_select_committees),
     "gov_consultations": ("Government consultations", load_gov_consultations),
+    "regulator_consultations": ("Regulator consultations", load_regulator_consultations),
 }
 
 
@@ -100,7 +110,8 @@ def main() -> None:
     d = payload["data"]
     print(f"wrote {OUT / 'index.html'}: {len(d['public_appointments']['roles'])} public appointments, "
           f"{len(d['select_committees']['items'])} calls for evidence, "
-          f"{len(d['gov_consultations']['items'])} consultations open")
+          f"{len(d['gov_consultations']['items'])} government and "
+          f"{len(d['regulator_consultations']['items'])} regulator consultations open")
 
 
 if __name__ == "__main__":

@@ -28,6 +28,7 @@ pip install -r requirements.txt
 python -m modules.public_appointments.scrape        # live scrape (~30 requests first run, 3 s apart)
 python -m modules.select_committees.fetch           # Parliament API (~60 requests first run)
 python -m modules.gov_consultations.fetch           # GOV.UK API (~100 requests first run)
+python -m modules.regulator_consultations.fetch [--dry-run]   # sitemaps + pages, 3 s apart per site
 for t in tests/test_*.py; do SCRAPE_DELAY=0 python $t; done   # offline tests
 python site/build.py && python -m http.server -d public 8000   # build + preview
 ```
@@ -74,6 +75,26 @@ Open consultations on GOV.UK.
 - Organisation matching uses publisher names, so every Environment Agency permit consultation
   scores for the weather theme, and every DfE one for education. Tune in `expertise.yml`.
 - State: `data/gov_consultations/consultations.json`.
+
+## Module: regulator_consultations
+
+Ofgem, Ofcom, FCA and Bank of England/PRA consultations. None has an API or feed of open
+consultations with closing dates, so each `Source` in `fetch.py` names its XML sitemap(s) and
+a URL regex. Candidates are matching URLs with `lastmod` in the last 180 days; each is fetched
+once and parsed generically: `h1`, meta description, a labelled closing date ("Closing date",
+"Consultation closes/closed", dd/mm/yyyy or "1 January 2027"), else "responses … by <date>"
+(PRA), and "Status: Open/Closed". Open = status not Closed and closing date not passed.
+
+- Ofgem `/consultation/` and `/call-for-input/` (its listing page is built by JavaScript);
+  Ofcom URLs containing `consultation` from the English sitemaps; FCA consultation and discussion
+  papers from this year and last (`cpYY-`, `dpYY-`); Bank of England URLs with a recent year and
+  "consultation" in the slug.
+- robots.txt: all allow plain scripts. The FCA disallows query strings except its sitemap pages,
+  so never use its search pages. Ofwat returns 403 to scripts: do not work around it.
+- Closed pages are kept 210 days so the sitemap window doesn't cause re-fetches.
+- If a regulator redesigns its pages, closing dates go missing first: check the run log
+  and `data/regulator_consultations/consultations.json` for open items with no `deadline_iso`.
+- State: `data/regulator_consultations/consultations.json` (also per-source run status).
 
 ## Rules that matter
 

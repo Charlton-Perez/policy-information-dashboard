@@ -9,6 +9,8 @@ so the right colleagues can be pointed at them:
 - **Select committee inquiries**: Commons, Lords and joint committee inquiries accepting written
   evidence, from the [UK Parliament Committees API](https://committees-api.parliament.uk).
 - **Government consultations**: open consultations on GOV.UK, from the GOV.UK Search and Content APIs.
+- **Regulator consultations**: Ofgem, Ofcom, the FCA and the Bank of England (including the PRA),
+  which consult on their own websites. Found through their sitemaps. (Ofwat blocks automated requests.)
 
 Each Monday a GitHub Action:
 
@@ -24,6 +26,7 @@ pip install -r requirements.txt
 python -m modules.public_appointments.scrape
 python -m modules.select_committees.fetch
 python -m modules.gov_consultations.fetch
+python -m modules.regulator_consultations.fetch    # ~15 min on a first run, a few minutes after
 python site/build.py
 python -m http.server -d public 8000    # then open http://localhost:8000
 ```

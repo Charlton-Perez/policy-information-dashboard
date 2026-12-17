@@ -15,7 +15,7 @@ import sys
 from modules.common import DATA, stamp
 
 # tab order on the page
-MODULES = ["public_appointments", "select_committees", "gov_consultations"]
+MODULES = ["public_appointments", "select_committees", "gov_consultations", "regulator_consultations"]
 
 
 def main() -> int:

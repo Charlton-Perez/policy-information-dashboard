@@ -91,6 +91,20 @@
     <div class="contacts" id="gc-contacts"></div>
     <p class="source">Open consultations published on <a href="https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations">GOV.UK</a>, from the GOV.UK Search and Content APIs. Devolved governments and some regulators consult on their own sites and are not included.</p>
   </section>
+  <section data-panel="regulator_consultations" hidden>
+    <div class="kpis" id="rc-kpis"></div>
+    <div class="controls">
+      <select id="rc-theme"><option value="">All Reading themes</option></select>
+      <input type="search" id="rc-q" placeholder="Search title, regulator, summary…">
+      <label class="chk"><input type="checkbox" id="rc-all"> Show consultations with no match</label>
+    </div>
+    <table>
+      <thead><tr><th>Consultation</th><th>Reading themes</th><th>Closes</th></tr></thead>
+      <tbody id="rc-rows"></tbody>
+    </table>
+    <div class="contacts" id="rc-contacts"></div>
+    <p class="source">Consultations from Ofgem, Ofcom, the Financial Conduct Authority and the Bank of England (including the PRA), which publish on their own websites. Found through each site's sitemap and read from the consultation page, so a closing date can occasionally be missed. Ofwat is not included: its website refuses automated requests.</p>
+  </section>
 </main>
 <footer>
   Every tab is matched to University of Reading expertise by keyword (themes in <code>modules/expertise.yml</code>).
@@ -213,6 +227,7 @@ function listPanel(pid, p, noun) {
 }
 listPanel("select_committees", "sc", "inquiries");
 listPanel("gov_consultations", "gc", "consultations");
+listPanel("regulator_consultations", "rc", "consultations");
 
 show(start);
 </script>

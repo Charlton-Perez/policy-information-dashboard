@@ -21,7 +21,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,6 +46,11 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: python -m modules.gov_consultations.fetch
+
+      - name: Regulator consultations
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python -m modules.regulator_consultations.fetch
 
       - name: Commit refreshed data
         if: github.event_name != 'push'
