@@ -112,7 +112,7 @@
    ],
    "house": "Commons",
    "first_seen": "2026-12-16",
-   "open": true,
+   "open": false,
    "matches": []
   },
   "9911": {
@@ -321,7 +321,7 @@
    ],
    "house": "Commons",
    "first_seen": "2026-12-16",
-   "open": true,
+   "open": false,
    "matches": []
   },
   "10139": {
@@ -636,7 +636,88 @@
    "first_seen": "2026-12-16",
    "open": true,
    "matches": []
+  },
+  "10088": {
+   "id": "10088",
+   "title": "The Civil Service Pensions Crisis",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10088/",
+   "opened": "2026-11-03",
+   "deadline_iso": "2027-01-06",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 6 January 2027 .",
+   "scope": "Capita took over administration of the Civil Service Pension Scheme in December 2025. Two months before, the PAC had warned in its report on successive government failures in the CSPS’ administration of a clear risk that Capita would not be ready to take over administration as planned. Capita made a statement at the time claiming this was not reflective of the current state of the transition. The PAC has been scrutinising the crisis that resulted following Capita’s takeover of the scheme, in which thousands of loyal and dedicated civil servants, and their families, had difficulties drawing on and collecting their pensions. Three evidence sessions have been held on Capita and the government’s attempts to mitigate the problems, and following correspondence from the PAC Chair, the government announced tax changes in Budget 2026 aimed at mitigating the impact of administrative delays in the scheme on bereaved families. In winter 2026/27 , the National Audit Office is expected to publish its report on the transfer of the CSPS to Capita. Proceeding from the NAO’s report, the Committee will take evidence from senior Cabinet Office officials and Capita’s leadership on issues including Capita’s performance, government’s oversight of Capita, and what efforts have been made to improve scheme member experience. Take part in our survey by 25 March 2027. Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-17",
+   "open": true,
+   "matches": []
+  },
+  "10114": {
+   "id": "10114",
+   "title": "Digitising NHS patient records",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10114/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-13",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 13 January 2027 .",
+   "scope": "As part of efforts to meet its ambitions in health policy, the government has invested billions in digital transformation. A key part of these efforts will see patients’ records integrated onto a single digital system. This would have benefits across the NHS with improvements to patient experience, productivity and coordination across services. In 2025, the Public Accounts Committee (PAC) reported on both the financial sustainability of the NHS , and the need to reduce waiting times for elective care . Across both reports, the PAC found that digital integration is a key weakness for the NHS and questioned whether senior officials were ready to prioritise the shift from analogue to digital. These concerns reflected those raised in a 2020 report in which the PAC remained unconvinced that the Department and NHS bodies have learned the lessons from previous IT programmes. A report from the National Audit Office (NAO), expected in Winter 2026/27, will consider what progress the Department of Health & Social Care (DHSC) and NHS England (NHSE) are making towards this integration. The NAO will also consider the oversight of programmes, and the likely value for money of investments. Proceeding from the NAO’s report, the PAC will hear evidence from witnesses including senior DHSC and NHSE officials, with questions likely to focus on the next phase of the digital transformation. They could also examine the likely barriers that could continue to hinder information sharing across health and care services. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-17",
+   "open": true,
+   "matches": []
+  },
+  "10117": {
+   "id": "10117",
+   "title": "Defence reform programme",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10117/",
+   "opened": "2026-11-13",
+   "deadline_iso": "2027-01-15",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 15 January 2027 .",
+   "scope": "The Ministry of Defence is currently undergoing a major transformation, which it says is its largest reform programme in half a century. The defence reform transformation programme is in response to the growing level of threat the UK faces, aims to tackle wasteful spending and strengthen the defence sector. The Public Accounts Committee (PAC) has previously examined and reported on MoD spending, on topics ranging from the MoD's tackling of economic crime and misconduct , which found that a lack of focus and leadership was leaving public funds exposed to fraud; to more recent scrutiny of the affordability of the Defence Investment Plan . A report from the National Audit Office (NAO), expected in Winter 2026/27, will examine whether the reforms align with the aims set out in the Strategic Defence Review (SDR). Proceeding from the NAO’s report, the PAC will hear evidence from witnesses, including senior MoD officials. Questions are likely to examine whether the MoD is on track to deliver the aims set out in the SDR, supported by the reforms, and ask how it is working to ensure value for taxpayers' money. The Committee will be taking evidence as part of its inquiry in due course. https://publications.parliament.uk/pa/cm/written-evidence-guidance.htm Please note that the Committee’s inquiry cannot assist with individual cases. If you need help with an individual problem you are having, you may wish to read the information on Parliament’s website about who you can contact with different issues.",
+   "committees": [
+    "Public Accounts Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-17",
+   "open": true,
+   "matches": []
+  },
+  "10200": {
+   "id": "10200",
+   "title": "Victims and survivors of violence against women and girls: experiences of the criminal justice system",
+   "type": "Inquiry",
+   "url": "https://committees.parliament.uk/work/10200/",
+   "opened": "2026-12-16",
+   "deadline_iso": "2027-02-10",
+   "deadline_time": "23:59",
+   "deadline_note": "The committee welcomes responses from anyone with answers to the questions in the call for evidence. The deadline to submit evidence is 11:59pm on 10 February 2027 .",
+   "scope": "The inquiry will focus on the operation of the criminal justice system from the perspective of the victims/survivors of all forms of VAWG. It will explore their experiences of engaging with the different elements of the criminal justice system, considering the impact of this engagement and the potential for improving interactions with the system throughout the process.",
+   "committees": [
+    "Home Affairs Committee",
+    "Justice Committee"
+   ],
+   "house": "Commons",
+   "first_seen": "2026-12-17",
+   "open": true,
+   "matches": [
+    {
+     "theme": "Law and justice",
+     "score": 5,
+     "matched": [
+      "Justice Committee"
+     ]
+    }
+   ]
   }
  },
- "updated": "2026-12-16T16:14:40+00:00"
+ "updated": "2026-12-17T10:10:58+00:00"
 }

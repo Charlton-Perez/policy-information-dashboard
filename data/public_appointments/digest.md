@@ -1,84 +1,28 @@
 # Public appointments: Reading expertise watch
 
-Updated 16 December 2026. 34 open roles, 29 match a Reading theme.
+Updated 17 December 2026. 35 open roles, 30 match a Reading theme.
 
 ## New this week
+
+### Built environment, construction and real estate
+Forward to: Henley Business School (Real Estate and Planning), School of the Built Environment
+
+- **[QEII Conference Centre Non-Executive Director](https://apply-for-public-appointment.service.gov.uk/roles/9739)**  
+  Ministry of Housing, Communities & Local Government · London  
+  Deadline: 5pm on 14 January 2027  
+  Pay: £500 per day  
+  Time: 15 day(s) per annum  
+  _Matched: housing, planning (score 4)_
 
 ### Business, finance and governance
 Forward to: Henley Business School
 
-- **[Bank of England - External Members Monetary Policy Committee](https://apply-for-public-appointment.service.gov.uk/roles/9763)**  
-  HM Treasury · London  
-  Deadline: Midday on 20 January 2027  
-  Pay: £179,200 per annum  
-  Time: Adhoc  
-  _Matched: Bank of England, Treasury Committee, banking, economics, economist, finance, financial services (score 19)_
-- **[National Savings & Investments - Non Executive Directors](https://apply-for-public-appointment.service.gov.uk/roles/9760)**  
-  HM Treasury · London  
-  Deadline: 12:15pm on 26 January 2027  
-  Pay: £800 per day  
-  Time: 45 day(s) per annum  
-  _Matched: accounting, banking, finance, financial services, investment, leadership, pensions (score 15)_
-- **[Trustee and Chair of the Audit and Risk Committee, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9756)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £13,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: audit and risk, finance, investment, leadership (score 8)_
-
-### Education and skills
-Forward to: Institute of Education
-
-- **[Deputy Chair of the Migration Advisory Committee](https://apply-for-public-appointment.service.gov.uk/roles/9709)**  
-  Home Office · Various  
-  Deadline: 10am on 18 January 2027  
-  Pay: £60,000 per annum  
-  Time: 2 day(s) per week  
-  _Matched: Skills England, skills (score 8)_
-- **[Bank of England - External Members Monetary Policy Committee](https://apply-for-public-appointment.service.gov.uk/roles/9763)**  
-  HM Treasury · London  
-  Deadline: Midday on 20 January 2027  
-  Pay: £179,200 per annum  
-  Time: Adhoc  
-  _Matched: assessment, skills (score 4)_
-
-### Environment, ecology and land
-Forward to: School of Biological Sciences, Centre for Agri-Environmental Research
-
-- **[Trustee, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9759)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £10,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: conservation, environment (score 4)_
-- **[Trustee and Chair of the Memorial Fund Panel, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9757)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £10,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: conservation, environment (score 4)_
-
-### Heritage, museums, archives and the arts
-Forward to: Museum of English Rural Life, Special Collections, School of Arts and Communication Design
-
-- **[Trustee, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9759)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £10,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: National Heritage Memorial Fund, archives, collections, cultural, heritage, museums (score 13)_
-- **[Trustee and Chair of the Memorial Fund Panel, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9757)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £10,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: National Heritage Memorial Fund, archives, collections, cultural, heritage, museums (score 13)_
-- **[Trustee and Chair of the Audit and Risk Committee, National Heritage Memorial Fund](https://apply-for-public-appointment.service.gov.uk/roles/9756)**  
-  Department for Digital, Culture, Media and Sport · Various  
-  Deadline: Midday on 13 January 2027  
-  Pay: £13,500 per annum  
-  Time: 5 day(s) per month  
-  _Matched: National Heritage Memorial Fund, archives, collections, cultural, heritage, museums (score 13)_
+- **[QEII Conference Centre Non-Executive Director](https://apply-for-public-appointment.service.gov.uk/roles/9739)**  
+  Ministry of Housing, Communities & Local Government · London  
+  Deadline: 5pm on 14 January 2027  
+  Pay: £500 per day  
+  Time: 15 day(s) per annum  
+  _Matched: accounting, audit and risk, corporate governance, finance, leadership (score 9)_
 
 ## All open matches
 
@@ -96,6 +40,12 @@ Forward to: Henley Business School (Real Estate and Planning), School of the Bui
   Deadline: 11pm on 11 January 2027  
   Pay: £15,000 per annum  
   Time: 2 day(s) per month  
+  _Matched: housing, planning (score 4)_
+- **[QEII Conference Centre Non-Executive Director](https://apply-for-public-appointment.service.gov.uk/roles/9739)**  
+  Ministry of Housing, Communities & Local Government · London  
+  Deadline: 5pm on 14 January 2027  
+  Pay: £500 per day  
+  Time: 15 day(s) per annum  
   _Matched: housing, planning (score 4)_
 
 ### Business, finance and governance
@@ -125,6 +75,12 @@ Forward to: Henley Business School
   Pay: £550 per day  
   Time: 70 day(s) per annum  
   _Matched: accounting, audit and risk, finance, leadership (score 9)_
+- **[QEII Conference Centre Non-Executive Director](https://apply-for-public-appointment.service.gov.uk/roles/9739)**  
+  Ministry of Housing, Communities & Local Government · London  
+  Deadline: 5pm on 14 January 2027  
+  Pay: £500 per day  
+  Time: 15 day(s) per annum  
+  _Matched: accounting, audit and risk, corporate governance, finance, leadership (score 9)_
 - **[British Transport Police Authority 3x Members](https://apply-for-public-appointment.service.gov.uk/roles/9742)**  
   Department for Transport · Various  
   Deadline: 9am on 11 January 2027  
